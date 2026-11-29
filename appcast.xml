@@ -5,22 +5,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 26 Nov 2026 21:08:22 +0200</pubDate>
-            <sparkle:version>468</sparkle:version>
+            <pubDate>Sun, 29 Nov 2026 15:45:28 +0200</pubDate>
+            <sparkle:version>474</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Bigger Meet window, per-window sidebar width, cleaner Board cards</h2><ul>
-<li>The Google Meet floating window opens bigger, at 394 by 560 points, so the call grid fits.</li>
-<li>Resizing the sidebar in one window no longer resizes the sidebar in your other windows. Each window keeps its own width, also after a restart.</li>
-<li>The &quot;Drop pane here to separate&quot; box is gone from the terminal sidebar. Use Move Out of Split (right-click or Cmd-K) to pull a pane out.</li>
-<li>Board card names no longer show &quot;Image #1&quot; or &quot;[Pasted text #N]&quot; from your first message.</li>
-<li>Board AI card names and icons are now off by default. Turn them on in Settings &gt; Board. Your earlier choice is kept.</li>
+            <description><![CDATA[<h2>Floating question panel, Cmd-Shift-T reopens windows, Board fixes</h2>
+<p><strong>Claude question panel</strong></p>
+<ul>
+<li>Claude&#x27;s questions open in their own floating panel, in the middle of the screen, on top of every app and Space. Clicks elsewhere, screenshots and app switches no longer close it.</li>
+<li>Drag it from any free area. Double-click a free area to put it back in the middle.</li>
+<li>When Claude asks in several tabs, the panel shows a tab for each, in Devkitty&#x27;s tab style. Switch with Cmd-1 to Cmd-9, Shift-Cmd-[ and Shift-Cmd-], or Ctrl-Tab (also on non-Latin keyboard layouts).</li>
+<li>&quot;Return to Tab&quot; opens the asking tab and closes the panel. The X and Esc only close the panel; the question stays in the terminal.</li>
+<li>Buttons and rows highlight under the mouse, also while Devkitty is in the background.</li>
+<li>Questions can be answered for 10 minutes. Yes/No permission cards still appear next to their tab and keep about 1 minute.</li>
+</ul>
+<p><strong>Windows and tabs</strong></p>
+<ul>
+<li>Cmd-Shift-T right after closing a window reopens the whole window: workspaces, tabs, tab groups, position and size. Terminals start fresh and Claude sessions resume.</li>
+<li>Closing a window now ends its terminals, like closing each tab. No hidden shells or agents keep running.</li>
+</ul>
+<p><strong>Board</strong></p>
+<ul>
+<li>A Board card follows its Claude conversation to a new tab, instead of showing &quot;Workspace closed&quot;. Existing boards repair on the next start.</li>
+<li>The card window&#x27;s right column no longer covers the left one. A closed workspace&#x27;s banner has its own Restore button.</li>
+<li>Board cards in Dropbox, iCloud Drive or Google Drive folders update their PR state again.</li>
+</ul>
+<p><strong>Fewer folder prompts</strong></p>
+<ul>
+<li>Devkitty&#x27;s own background checks skip cloud folders like Dropbox, iCloud Drive and Google Drive.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build468/DevKitty-1.0.0-468.zip" length="26501837" type="application/octet-stream" sparkle:edSignature="mI92RcM9dJRzLWFZc4/nt2tWWfQZDkqJ76dMJ92k39AqqKIX/f6XOqHAp95gfkdLwFQdFRiSOhuaxfN+X4+AAg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build474/DevKitty-1.0.0-474.zip" length="26570133" type="application/octet-stream" sparkle:edSignature="mPybFQ889Eb6BMdq21iwxizyX5rGPsP2JMOqLh2Grf8Rbr+ZmCdzz5MknDSJG3N9bT6wIIGUrs+iCk1+x3b5Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QiliffLsGkAP28V6V1aVYoNi43pQgVrjGsZwIOmU5X++92ny2eVz8mpCKtM5Bvj7n6b23un7GjuKB/BA8z5iAQ==
-length: 1859
+edSignature: 2iJU7knRvSmN4srmquTP4r1p4x4ta5RAnM2RIp99jYII2r9N1BSDQj4xSyQdYVCa7YKJvTZs9SwIN+1OKFKHDw==
+length: 3068
 -->

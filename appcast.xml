@@ -5,40 +5,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 29 Nov 2026 15:45:28 +0200</pubDate>
-            <sparkle:version>474</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 00:02:27 +0200</pubDate>
+            <sparkle:version>480</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Floating question panel, Cmd-Shift-T reopens windows, Board fixes</h2>
-<p><strong>Claude question panel</strong></p>
+            <description><![CDATA[<h2>Question panel: permission cards, keyboard and Submit</h2>
+<p><strong>Claude questions</strong></p>
 <ul>
-<li>Claude&#x27;s questions open in their own floating panel, in the middle of the screen, on top of every app and Space. Clicks elsewhere, screenshots and app switches no longer close it.</li>
-<li>Drag it from any free area. Double-click a free area to put it back in the middle.</li>
-<li>When Claude asks in several tabs, the panel shows a tab for each, in Devkitty&#x27;s tab style. Switch with Cmd-1 to Cmd-9, Shift-Cmd-[ and Shift-Cmd-], or Ctrl-Tab (also on non-Latin keyboard layouts).</li>
-<li>&quot;Return to Tab&quot; opens the asking tab and closes the panel. The X and Esc only close the panel; the question stays in the terminal.</li>
-<li>Buttons and rows highlight under the mouse, also while Devkitty is in the background.</li>
-<li>Questions can be answered for 10 minutes. Yes/No permission cards still appear next to their tab and keep about 1 minute.</li>
+<li>The question panel takes the keyboard when it shows. Up and Down move between answers at once; in a multi-choice question Space ticks the row.</li>
+<li>Next and Submit are always available, like in Claude Code: you can skip questions. Skipped questions are left out of the reply.</li>
+<li>Return, Space and numbers wait a moment after the panel shows, so a stray key or click cannot answer.</li>
+<li>After you answer one tab, number keys keep working on the next question.</li>
+<li>The panel no longer blinks, resizes or jumps between questions. The tab row is always shown.</li>
+<li>The footer has a quiet &quot;Answer in terminal&quot; on the left and Next or Submit on the right.</li>
 </ul>
-<p><strong>Windows and tabs</strong></p>
+<p><strong>Permission cards</strong></p>
 <ul>
-<li>Cmd-Shift-T right after closing a window reopens the whole window: workspaces, tabs, tab groups, position and size. Terminals start fresh and Claude sessions resume.</li>
-<li>Closing a window now ends its terminals, like closing each tab. No hidden shells or agents keep running.</li>
+<li>Claude&#x27;s Yes/No permission cards open in the same floating panel as its questions, with a tab per waiting prompt, Return to Tab, and an X and Esc that only close.</li>
+<li>Moving or clicking another window no longer closes the card. Long commands show their full hook text.</li>
+<li>Yes/No cards never take the keyboard on their own, so a second Return cannot approve a command.</li>
+</ul>
+<p><strong>Activity dots</strong></p>
+<ul>
+<li>No more orange dot and working animation stuck after background agents finish; you get one &quot;finished&quot; at the end.</li>
+<li>A &quot;finished&quot; dot on a tab you are already looking at no longer stays.</li>
 </ul>
 <p><strong>Board</strong></p>
 <ul>
-<li>A Board card follows its Claude conversation to a new tab, instead of showing &quot;Workspace closed&quot;. Existing boards repair on the next start.</li>
-<li>The card window&#x27;s right column no longer covers the left one. A closed workspace&#x27;s banner has its own Restore button.</li>
-<li>Board cards in Dropbox, iCloud Drive or Google Drive folders update their PR state again.</li>
-</ul>
-<p><strong>Fewer folder prompts</strong></p>
-<ul>
-<li>Devkitty&#x27;s own background checks skip cloud folders like Dropbox, iCloud Drive and Google Drive.</li>
+<li>Copy Card ID in the card menu and in the card details menu.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build474/DevKitty-1.0.0-474.zip" length="26570133" type="application/octet-stream" sparkle:edSignature="mPybFQ889Eb6BMdq21iwxizyX5rGPsP2JMOqLh2Grf8Rbr+ZmCdzz5MknDSJG3N9bT6wIIGUrs+iCk1+x3b5Aw=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build480/DevKitty-1.0.0-480.zip" length="26561816" type="application/octet-stream" sparkle:edSignature="WayXx7bXSE/mUT2e4glNxqMcsGKfHrHqmTr7YhOJ+eeCJXBLSpxmmSnDZjUdU6ULtwQWxs9//CVHwca95Xu3Bg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2iJU7knRvSmN4srmquTP4r1p4x4ta5RAnM2RIp99jYII2r9N1BSDQj4xSyQdYVCa7YKJvTZs9SwIN+1OKFKHDw==
-length: 3068
+edSignature: r4kxhOiOQ90bpIOxRaoVqn66q4P2w6MNarUdbyMWdcfcTiNTugwYDBi3BjZjSY4zLNwBwxS54EEj8CLup8+KDg==
+length: 2751
 -->

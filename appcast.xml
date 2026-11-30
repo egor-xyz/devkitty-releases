@@ -5,40 +5,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 30 Nov 2026 00:02:27 +0200</pubDate>
-            <sparkle:version>480</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 11:20:07 +0200</pubDate>
+            <sparkle:version>485</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Question panel: permission cards, keyboard and Submit</h2>
+            <description><![CDATA[<h2>Question panel stays, GitHub Actions window, terminal fixes</h2>
 <p><strong>Claude questions</strong></p>
 <ul>
-<li>The question panel takes the keyboard when it shows. Up and Down move between answers at once; in a multi-choice question Space ticks the row.</li>
-<li>Next and Submit are always available, like in Claude Code: you can skip questions. Skipped questions are left out of the reply.</li>
-<li>Return, Space and numbers wait a moment after the panel shows, so a stray key or click cannot answer.</li>
-<li>After you answer one tab, number keys keep working on the next question.</li>
-<li>The panel no longer blinks, resizes or jumps between questions. The tab row is always shown.</li>
-<li>The footer has a quiet &quot;Answer in terminal&quot; on the left and Next or Submit on the right.</li>
+<li>A question no longer vanishes from the panel while it still waits. The panel closes it only when Claude reports it answered (in the panel or the terminal) or the request ends.</li>
+<li>An answered card no longer comes back, and an old card no longer stays in front of a new one.</li>
 </ul>
-<p><strong>Permission cards</strong></p>
+<p><strong>GitHub Actions window</strong></p>
 <ul>
-<li>Claude&#x27;s Yes/No permission cards open in the same floating panel as its questions, with a tab per waiting prompt, Return to Tab, and an X and Esc that only close.</li>
-<li>Moving or clicking another window no longer closes the card. Long commands show their full hook text.</li>
-<li>Yes/No cards never take the keyboard on their own, so a second Return cannot approve a command.</li>
+<li>If you drag the window off your screens, it moves back onto the nearest screen when you let go. A saved spot outside every screen is no longer restored.</li>
+<li>It can no longer be resized below 200 pt by accident.</li>
+<li>New in Cmd-K: Reset GitHub Actions Window Position.</li>
 </ul>
-<p><strong>Activity dots</strong></p>
+<p><strong>Terminal</strong></p>
 <ul>
-<li>No more orange dot and working animation stuck after background agents finish; you get one &quot;finished&quot; at the end.</li>
-<li>A &quot;finished&quot; dot on a tab you are already looking at no longer stays.</li>
+<li>The search bar (Cmd-F) takes clicks again: click and select in the field, and click Up, Down and X.</li>
+<li>Reset Terminal no longer leaves a blank tab: the running program (a shell or Claude) draws itself again.</li>
 </ul>
 <p><strong>Board</strong></p>
 <ul>
-<li>Copy Card ID in the card menu and in the card details menu.</li>
+<li>Opening a workspace you named links the one card with that name that has no workspace yet, instead of making a second card. The workspace keeps the name you typed.</li>
+<li>The search field on the right gets the same room as the greeting on the left.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build480/DevKitty-1.0.0-480.zip" length="26561816" type="application/octet-stream" sparkle:edSignature="WayXx7bXSE/mUT2e4glNxqMcsGKfHrHqmTr7YhOJ+eeCJXBLSpxmmSnDZjUdU6ULtwQWxs9//CVHwca95Xu3Bg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build485/DevKitty-1.0.0-485.zip" length="26580771" type="application/octet-stream" sparkle:edSignature="g0RHHJ00salDy5B6LXJhOvy+d8wIZ/bq5mxBHNk7OCjfpPOHwt5nD2aqolUyhgi/bIsCYoOWCovBcgD5ypJPDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: r4kxhOiOQ90bpIOxRaoVqn66q4P2w6MNarUdbyMWdcfcTiNTugwYDBi3BjZjSY4zLNwBwxS54EEj8CLup8+KDg==
-length: 2751
+edSignature: 6Iq579fFvkI83Rsl5K2owB9/fT5c8G0qtrBt5sl/M9/9VoTuQSb9clDrL+38qo1gU3stZlajPyVD0Inm/D+iBg==
+length: 2438
 -->

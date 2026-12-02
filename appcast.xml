@@ -5,27 +5,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 30 Nov 2026 16:47:02 +0200</pubDate>
-            <sparkle:version>487</sparkle:version>
+            <pubDate>Wed, 02 Dec 2026 09:47:27 +0200</pubDate>
+            <sparkle:version>495</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Devkitty 1.0.0 (build 487)</h2>
+            <description><![CDATA[<h2>Devkitty 1.0.0 (build 495)</h2>
+<p>Changes since build 487.</p>
 <ul>
-<li>Board AI chat: a message with an image shows once.</li>
-<li>Board: a card with no goal gets a short name from the session's first prompt and branch. Board AI names such cards when asked and can find a pasted session id.</li>
-<li>Board: a new tab with a different task gets its own card without waiting for a goal. The new card is never named after the workspace or folder.</li>
-<li>Board: a session that works a long time in one turn now gets a goal while it runs.</li>
-<li>Board: temporary card names show in italics until the first goal. Near-same names in one folder get a hint line.</li>
-<li>Sidebar: a Board AI button on the Board opens and closes the chat panel.</li>
-<li>Agent sessions: the Devkitty note now says when to use the devkitty command.</li>
-<li>Music player (Glass): the cover changes only after the new artwork loads.</li>
+<li>Permission window: it looks and works like the question window and shows Claude's own options, including "always allow", the file path and a short preview. Click or press a digit to answer.</li>
+<li>Permission window: a long command (for example a script) shows whole in a scroll box, with Yes and No. "Hook says" text is shown again when the top of a long command scrolled off the terminal.</li>
+<li>New AI session: a card's "New AI session" asks for the folder first, then the agent (claude and its wrappers, codex, Cursor agent, Gemini, OpenCode). The new session opens as one more tab on the same card. Also in Cmd-P.</li>
+<li>Board cards start Claude Code or Codex sessions from the card's "Add a workspace tab" menu.</li>
+<li>Board: chats keep the card you know. A name you typed (Claude /rename) is never replaced, a duplicate card is merged back, and a Done report counts only for its own chat.</li>
+<li>Board: no lost cards. A damaged board is kept as a backup and never overwritten. Restore on a closed card resumes its chat with the same launcher and account.</li>
+<li>Board AI: round chat button at the bottom-left of the board, name history with "Restore previous name", "AI Rename" and "AI Icon" in tab and workspace menus, and Board AI settings together under Board AI.</li>
+<li>GitHub project sync (Settings > Integrations > GitHub): read-only; cards linked to issues assigned to you show a badge like "#123 · Status".</li>
+<li>Task type tags (feat, fix, docs and more) appear before the workspace title, with a Type filter on the Board.</li>
+<li>Question window: it can be resized and dragged, has a terminal look and a Sunset skin, and keyboard shortcuts keep working after answering.</li>
 </ul>
 <p>Requires macOS 27 or later on Apple Silicon.</p>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build487/DevKitty-1.0.0-487.zip" length="26656340" type="application/octet-stream" sparkle:edSignature="UuBrX1NkpKyIBVyQrmkxmK+rnPTcV3RwTaUH/E9vQIUcuf1Ohvob4ZbsWMkH30RtY6s/D51t6dyJLiLQ2uTkDA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build495/DevKitty-1.0.0-495.zip" length="27124676" type="application/octet-stream" sparkle:edSignature="7mF8u4gdL1dAjj2VGOPeZlvk19oy8Q6JsZllDRpZAnxSpdyJp9FiIlYgk9CicQhGZyOYX0BCWfwBE9z1yoswDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FSb1jtTAVvDjWEh8WA1310Nc2fb7bHA5IythgBe5C2ly0JOOA0XG2eAU6aVbBrSqILj/ywzFFmY3BSIiyE2jDQ==
-length: 2064
+edSignature: EtBGhNicIbO9S7NB4YXoLnetn9NCZA4bQ1siWglFqGeQ+2j3HtlQVoWxZhxVY67QVER/qcoovQDA7M6qbq/xCQ==
+length: 2962
 -->

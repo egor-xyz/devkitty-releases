@@ -5,30 +5,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 02 Dec 2026 09:47:27 +0200</pubDate>
-            <sparkle:version>495</sparkle:version>
+            <pubDate>Fri, 04 Dec 2026 23:30:53 +0200</pubDate>
+            <sparkle:version>501</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Devkitty 1.0.0 (build 495)</h2>
-<p>Changes since build 487.</p>
+            <description><![CDATA[<p>Builds 496–501 since build 495.</p>
+<h3>AI widget</h3>
 <ul>
-<li>Permission window: it looks and works like the question window and shows Claude's own options, including "always allow", the file path and a short preview. Click or press a digit to answer.</li>
-<li>Permission window: a long command (for example a script) shows whole in a scroll box, with Yes and No. "Hook says" text is shown again when the top of a long command scrolled off the terminal.</li>
-<li>New AI session: a card's "New AI session" asks for the folder first, then the agent (claude and its wrappers, codex, Cursor agent, Gemini, OpenCode). The new session opens as one more tab on the same card. Also in Cmd-P.</li>
-<li>Board cards start Claude Code or Codex sessions from the card's "Add a workspace tab" menu.</li>
-<li>Board: chats keep the card you know. A name you typed (Claude /rename) is never replaced, a duplicate card is merged back, and a Done report counts only for its own chat.</li>
-<li>Board: no lost cards. A damaged board is kept as a backup and never overwritten. Restore on a closed card resumes its chat with the same launcher and account.</li>
-<li>Board AI: round chat button at the bottom-left of the board, name history with "Restore previous name", "AI Rename" and "AI Icon" in tab and workspace menus, and Board AI settings together under Board AI.</li>
-<li>GitHub project sync (Settings > Integrations > GitHub): read-only; cards linked to issues assigned to you show a badge like "#123 · Status".</li>
-<li>Task type tags (feat, fix, docs and more) appear before the workspace title, with a Type filter on the Board.</li>
-<li>Question window: it can be resized and dragged, has a terminal look and a Sunset skin, and keyboard shortcuts keep working after answering.</li>
+<li>One AI widget per window, like the CPU widget. It stays in one place when you split or close panes.</li>
+<li>It always shows the focused pane of the selected tab. A pane with no agent data shows an empty widget, so you see that the tab changed.</li>
+<li>When the AI widget and the CPU widget use the same corner, the AI widget moves aside. A position you dragged is never moved.</li>
+<li>Cmd-P &quot;Show AI Widget&quot; brings back a hidden widget.</li>
 </ul>
-<p>Requires macOS 27 or later on Apple Silicon.</p>
+<h3>Names</h3>
+<ul>
+<li>A card, its tab and its workspace show one name for one task. The pull request title wins over the AI name.</li>
+<li>A name you type stays until you ask for an AI name. A /rename in a chat never replaces it.</li>
+<li>Claude&#x27;s automatic chat titles and placeholders such as &quot;[Image #2]&quot; never name a tab or card.</li>
+<li>Card menu and Cmd-P: &quot;AI Rename&quot; and &quot;AI Icon&quot;.</li>
+<li>A workspace shows a type badge only when all its tasks have the same type.</li>
+</ul>
+<h3>Other</h3>
+<ul>
+<li>Markdown preview: select and copy text across paragraphs, headings and lists. Long code lines wrap.</li>
+<li>Settings: clearer groups and descriptions. Search opens and highlights the setting.</li>
+<li>GitHub project settings moved to the Board AI page.</li>
+</ul>
+<h3>Limits</h3>
+<ul>
+<li>A widget you dragged before can open a few points from its old spot.</li>
+</ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build495/DevKitty-1.0.0-495.zip" length="27124676" type="application/octet-stream" sparkle:edSignature="7mF8u4gdL1dAjj2VGOPeZlvk19oy8Q6JsZllDRpZAnxSpdyJp9FiIlYgk9CicQhGZyOYX0BCWfwBE9z1yoswDg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build501/DevKitty-1.0.0-501.zip" length="27325048" type="application/octet-stream" sparkle:edSignature="+tCbgMGlLrx3yQL+S2Fs6D0l8ZQYWtK5rsPn0/KPmRcEC3i682+tKp/l8GL0sKPI0KvvaQfwv2fa+jlOyvuUCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EtBGhNicIbO9S7NB4YXoLnetn9NCZA4bQ1siWglFqGeQ+2j3HtlQVoWxZhxVY67QVER/qcoovQDA7M6qbq/xCQ==
-length: 2962
+edSignature: MxFxZSQkWrJM01F4vkPGdvxUFwPmBmXEoamh8QQmc7g4StouK06sS0idQpXoMAgwP7Vk2+kQWscpFTcru16JCw==
+length: 2565
 -->

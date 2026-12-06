@@ -5,23 +5,44 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 06 Dec 2026 10:00:08 +0200</pubDate>
-            <sparkle:version>502</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 18:30:36 +0200</pubDate>
+            <sparkle:version>511</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Build 502.</p>
+            <description><![CDATA[<p>Builds 502–511 since build 501.</p>
+<h3>Board and GitHub</h3>
+<ul>
+<li>GitHub Project items show on the Board. Moving a card or picking a Status updates the GitHub Status.</li>
+<li>A session card links to its project issue automatically, and the duplicate issue card goes away.</li>
+<li>&quot;Create GitHub issue&quot; in the card window. The repository list fills itself.</li>
+<li>Card window: Description and &quot;Issue #N comments&quot; tabs, a Members row with GitHub avatars, and a link toolbar.</li>
+<li>When a session moves to another task, the Board makes a new card and finishes the old one. /clear never splits a card.</li>
+<li>&quot;Go implement&quot; and &quot;AI Icon&quot; in the card window.</li>
+</ul>
 <h3>AI widget</h3>
 <ul>
-<li>The AI widget shows only when the selected tab has a running Claude, Codex or Cursor agent.</li>
-<li>A browser tab alone or a terminal with no agent hides the widget.</li>
-<li>In a split with a browser or a plain shell focused, the widget shows the agent pane of that split.</li>
-<li>Hide works for the whole split. Cmd-P &quot;Show AI Widget&quot; brings it back from any pane of that split.</li>
+<li>It shows only when the selected tab has a running Claude, Codex or Cursor agent.</li>
+</ul>
+<h3>Cmd+P</h3>
+<ul>
+<li>Opens much faster. The Settings list opens right away.</li>
+<li>Rows no longer touch the panel edge.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Cmd+N and other menu shortcuts work again after Cmd+P, the icon picker or Quick AI closes.</li>
+<li>Claude sessions no longer print the devkitty-report block when Board AI fails.</li>
+</ul>
+<h3>Limits</h3>
+<ul>
+<li>Writing the Status back to GitHub is new. Try it on a test project first.</li>
+<li>Widgets keep their places when the screen gets smaller only after you drag each widget once.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build502/DevKitty-1.0.0-502.zip" length="27330174" type="application/octet-stream" sparkle:edSignature="6A/41wY7KNAcoJpOnRVar1svW2/f57dpHQF7fVxaPnmYVxpaawd/GLQyqo026KFKVMX2352u0h8MtUmMTpxLBw=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build511/DevKitty-1.0.0-511.zip" length="27745478" type="application/octet-stream" sparkle:edSignature="xNoYWs+ScyQO5LAtCJICQwys0raG8iFK00AmMobOS19ISmispI/6i1lP4N4ReSbTPNCs1hbXk+GAah3h8wBsDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o7zFTKGKQx6vLBZ/MRfM9RYsTaHwUUxiOSOGW8nYozgFwbV3JezLwPqRaKMW/cvd2IvDH0GVC8exPG8yWgmwBQ==
-length: 1568
+edSignature: J/iLCPCS3ldfqFficpzUA6hVprI+d3cWAqKY4jaj08qUp5TdjqBn1uFGuHF3ji/X9uLP9N2LbhrfmJFVMGUuCg==
+length: 2524
 -->

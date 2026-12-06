@@ -5,41 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Fri, 04 Dec 2026 23:30:53 +0200</pubDate>
-            <sparkle:version>501</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 10:00:08 +0200</pubDate>
+            <sparkle:version>502</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 496–501 since build 495.</p>
+            <description><![CDATA[<p>Build 502.</p>
 <h3>AI widget</h3>
 <ul>
-<li>One AI widget per window, like the CPU widget. It stays in one place when you split or close panes.</li>
-<li>It always shows the focused pane of the selected tab. A pane with no agent data shows an empty widget, so you see that the tab changed.</li>
-<li>When the AI widget and the CPU widget use the same corner, the AI widget moves aside. A position you dragged is never moved.</li>
-<li>Cmd-P &quot;Show AI Widget&quot; brings back a hidden widget.</li>
-</ul>
-<h3>Names</h3>
-<ul>
-<li>A card, its tab and its workspace show one name for one task. The pull request title wins over the AI name.</li>
-<li>A name you type stays until you ask for an AI name. A /rename in a chat never replaces it.</li>
-<li>Claude&#x27;s automatic chat titles and placeholders such as &quot;[Image #2]&quot; never name a tab or card.</li>
-<li>Card menu and Cmd-P: &quot;AI Rename&quot; and &quot;AI Icon&quot;.</li>
-<li>A workspace shows a type badge only when all its tasks have the same type.</li>
-</ul>
-<h3>Other</h3>
-<ul>
-<li>Markdown preview: select and copy text across paragraphs, headings and lists. Long code lines wrap.</li>
-<li>Settings: clearer groups and descriptions. Search opens and highlights the setting.</li>
-<li>GitHub project settings moved to the Board AI page.</li>
-</ul>
-<h3>Limits</h3>
-<ul>
-<li>A widget you dragged before can open a few points from its old spot.</li>
+<li>The AI widget shows only when the selected tab has a running Claude, Codex or Cursor agent.</li>
+<li>A browser tab alone or a terminal with no agent hides the widget.</li>
+<li>In a split with a browser or a plain shell focused, the widget shows the agent pane of that split.</li>
+<li>Hide works for the whole split. Cmd-P &quot;Show AI Widget&quot; brings it back from any pane of that split.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build501/DevKitty-1.0.0-501.zip" length="27325048" type="application/octet-stream" sparkle:edSignature="+tCbgMGlLrx3yQL+S2Fs6D0l8ZQYWtK5rsPn0/KPmRcEC3i682+tKp/l8GL0sKPI0KvvaQfwv2fa+jlOyvuUCA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build502/DevKitty-1.0.0-502.zip" length="27330174" type="application/octet-stream" sparkle:edSignature="6A/41wY7KNAcoJpOnRVar1svW2/f57dpHQF7fVxaPnmYVxpaawd/GLQyqo026KFKVMX2352u0h8MtUmMTpxLBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MxFxZSQkWrJM01F4vkPGdvxUFwPmBmXEoamh8QQmc7g4StouK06sS0idQpXoMAgwP7Vk2+kQWscpFTcru16JCw==
-length: 2565
+edSignature: o7zFTKGKQx6vLBZ/MRfM9RYsTaHwUUxiOSOGW8nYozgFwbV3JezLwPqRaKMW/cvd2IvDH0GVC8exPG8yWgmwBQ==
+length: 1568
 -->

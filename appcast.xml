@@ -5,44 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 06 Dec 2026 18:30:36 +0200</pubDate>
-            <sparkle:version>511</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 09:13:09 +0200</pubDate>
+            <sparkle:version>513</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 502–511 since build 501.</p>
-<h3>Board and GitHub</h3>
+            <description><![CDATA[<p>Builds 512–513 since build 511.</p>
+<h3>Widgets</h3>
 <ul>
-<li>GitHub Project items show on the Board. Moving a card or picking a Status updates the GitHub Status.</li>
-<li>A session card links to its project issue automatically, and the duplicate issue card goes away.</li>
-<li>&quot;Create GitHub issue&quot; in the card window. The repository list fills itself.</li>
-<li>Card window: Description and &quot;Issue #N comments&quot; tabs, a Members row with GitHub avatars, and a link toolbar.</li>
-<li>When a session moves to another task, the Board makes a new card and finishes the old one. /clear never splits a card.</li>
-<li>&quot;Go implement&quot; and &quot;AI Icon&quot; in the card window.</li>
-</ul>
-<h3>AI widget</h3>
-<ul>
-<li>It shows only when the selected tab has a running Claude, Codex or Cursor agent.</li>
-</ul>
-<h3>Cmd+P</h3>
-<ul>
-<li>Opens much faster. The Settings list opens right away.</li>
-<li>Rows no longer touch the panel edge.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li>Cmd+N and other menu shortcuts work again after Cmd+P, the icon picker or Quick AI closes.</li>
-<li>Claude sessions no longer print the devkitty-report block when Board AI fails.</li>
-</ul>
-<h3>Limits</h3>
-<ul>
-<li>Writing the Status back to GitHub is new. Try it on a test project first.</li>
-<li>Widgets keep their places when the screen gets smaller only after you drag each widget once.</li>
+<li>Widget positions saved before build 509 switch to the new edge-relative positions by themselves. You no longer need to drag each widget once.</li>
+<li>You can still put a widget over or under another one.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build511/DevKitty-1.0.0-511.zip" length="27745478" type="application/octet-stream" sparkle:edSignature="xNoYWs+ScyQO5LAtCJICQwys0raG8iFK00AmMobOS19ISmispI/6i1lP4N4ReSbTPNCs1hbXk+GAah3h8wBsDA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build513/DevKitty-1.0.0-513.zip" length="27749158" type="application/octet-stream" sparkle:edSignature="arwZuNs694lUNteSGETUVSBohB3nEJzP+X+lljFEgWUD4rP4nu59H9J7wDGx0lwOHyJ9wdbv9Ertja8pOYVODg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: J/iLCPCS3ldfqFficpzUA6hVprI+d3cWAqKY4jaj08qUp5TdjqBn1uFGuHF3ji/X9uLP9N2LbhrfmJFVMGUuCg==
-length: 2524
+edSignature: 1ddHj9OgePF2ZXvv2iuj84AtCuw2RRSI7wVWloRkAmIFE3x8tImjjT0oz3TtRi6efDiLo1ClIldTQFgKzq4kDw==
+length: 1401
 -->

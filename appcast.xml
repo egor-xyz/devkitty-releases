@@ -5,21 +5,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 07 Dec 2026 09:13:09 +0200</pubDate>
-            <sparkle:version>513</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 11:45:51 +0200</pubDate>
+            <sparkle:version>515</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 512–513 since build 511.</p>
-<h3>Widgets</h3>
+            <description><![CDATA[<p>Builds 514–515 since build 513.</p>
+<h3>Split panes</h3>
 <ul>
-<li>Widget positions saved before build 509 switch to the new edge-relative positions by themselves. You no longer need to drag each widget once.</li>
-<li>You can still put a widget over or under another one.</li>
+<li>In a split, the panes you are not typing in are dimmed, so the active pane is easy to see. A single pane is never dimmed.</li>
+<li>On by default. Turn it off in Settings &gt; Terminal, or with &quot;Dim unfocused split panes&quot; in Cmd+P.</li>
+<li><code>unfocused-split-opacity</code> and <code>unfocused-split-fill</code> in the Advanced Ghostty configuration set how dark and which colour.</li>
+</ul>
+<h3>Agent questions</h3>
+<ul>
+<li>A question or Yes/No panel always opens in the middle of the terminal that asked it.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build513/DevKitty-1.0.0-513.zip" length="27749158" type="application/octet-stream" sparkle:edSignature="arwZuNs694lUNteSGETUVSBohB3nEJzP+X+lljFEgWUD4rP4nu59H9J7wDGx0lwOHyJ9wdbv9Ertja8pOYVODg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build515/DevKitty-1.0.0-515.zip" length="27760623" type="application/octet-stream" sparkle:edSignature="kQ5GHi4hKMIzmVJid/IjaRufjs1Cy1nplzgG4iR2WRTgJ5w9In3dq3kEIwZ66iR5uAZAvNVWdzF2wLThJeXFCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1ddHj9OgePF2ZXvv2iuj84AtCuw2RRSI7wVWloRkAmIFE3x8tImjjT0oz3TtRi6efDiLo1ClIldTQFgKzq4kDw==
-length: 1401
+edSignature: T2FySlTu74clOyVpiGxfC7uDAmi0VEDssm+m02Tx7fAPge9sLuzHRkvMQTQ32HfPovpBtaaue4I568pmpIoRBA==
+length: 1724
 -->

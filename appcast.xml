@@ -5,26 +5,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Tue, 08 Dec 2026 11:45:51 +0200</pubDate>
-            <sparkle:version>515</sparkle:version>
+            <pubDate>Sat, 12 Dec 2026 14:42:37 +0200</pubDate>
+            <sparkle:version>526</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 514–515 since build 513.</p>
-<h3>Split panes</h3>
+            <description><![CDATA[<p>Builds 516–526 since build 515.</p>
+<p><strong>Welcome</strong></p>
 <ul>
-<li>In a split, the panes you are not typing in are dimmed, so the active pane is easy to see. A single pane is never dimmed.</li>
-<li>On by default. Turn it off in Settings &gt; Terminal, or with &quot;Dim unfocused split panes&quot; in Cmd+P.</li>
-<li><code>unfocused-split-opacity</code> and <code>unfocused-split-fill</code> in the Advanced Ghostty configuration set how dark and which colour.</li>
+<li>New users get a short Welcome tab: appearance, extensions, connecting your agents, a feature tour with switches, and a list of everything in Devkitty. Existing users do not see it on update. Open it any time with &quot;Show onboarding&quot; in Cmd+P.</li>
+<li>Devkitty Agent Skill: one switch installs the skill for Claude Code and Codex, so agent sessions can open tabs.</li>
 </ul>
-<h3>Agent questions</h3>
+<p><strong>Board</strong></p>
 <ul>
-<li>A question or Yes/No panel always opens in the middle of the terminal that asked it.</li>
+<li>A card goes to Done only when its session says the work is done or the card&#x27;s own pull request is merged. Closing a workspace never moves a card.</li>
+<li>An open pull request from another ticket no longer keeps a card in Need You.</li>
+<li>Sessions can report done with optional follow-ups; they show in the card brief.</li>
+<li>A pull request a session reports gives the card its name right away.</li>
+</ul>
+<p><strong>Browser</strong></p>
+<ul>
+<li>Local HTML files open as real pages: scripts run, and CSS and images from the same folder load.</li>
+<li>Picture in Picture: the video opens on the monitor of its tab, Back to tab works, and a stuck floating video closes by itself.</li>
+<li>The minimized call bar drags from any empty space.</li>
+<li>Split browser panes are not dimmed by default.</li>
+</ul>
+<p><strong>Other</strong></p>
+<ul>
+<li>Markdown preview uses the full width of the pane.</li>
+<li>zmx 1.0.2. Ghostty updated to the 2026-12-07 version. mediaremote-adapter 0.9.1, PostHog 3.98.2.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build515/DevKitty-1.0.0-515.zip" length="27760623" type="application/octet-stream" sparkle:edSignature="kQ5GHi4hKMIzmVJid/IjaRufjs1Cy1nplzgG4iR2WRTgJ5w9In3dq3kEIwZ66iR5uAZAvNVWdzF2wLThJeXFCQ=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build526/DevKitty-1.0.0-526.zip" length="28358178" type="application/octet-stream" sparkle:edSignature="HyMfzVaexAJIGWFRlnlijjxknC+7Zxe8ACtAk/ZRLHyGLOe/ETcbU2JLRt1FEKtNzu311M4U0a9XUlD1AgVqCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: T2FySlTu74clOyVpiGxfC7uDAmi0VEDssm+m02Tx7fAPge9sLuzHRkvMQTQ32HfPovpBtaaue4I568pmpIoRBA==
-length: 1724
+edSignature: hVVFQ7vjV1lQAEVzEyKhfUInYpJd1OTDqDvKs1oJkI0Fh50G3kSYa3Tg2aLukFkDcXtBvy4kUVf2KNaByk+5AQ==
+length: 2643
 -->

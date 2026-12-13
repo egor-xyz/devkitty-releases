@@ -1,25 +1,28 @@
-# DevKitty Native releases
+# Devkitty releases
 
 This repository hosts public application downloads and the signed Sparkle update
-feed for DevKitty Native. It does not contain the application source code.
+feed for Devkitty. It does not contain the application source code.
 
 **Platform:** macOS 27 or newer, Apple Silicon.
+**Bundle ID:** `app.devkitty.terminal` (team `74HV266F6J`).
 
-## Downloads
+## Download
 
-App downloads will appear under [Releases](https://github.com/egor-xyz/devkitty-releases/releases)
-after Developer ID signing and Apple notarization are complete. No app download
-has been published yet.
+**Current build:** [Download the latest Devkitty](https://github.com/egor-xyz/devkitty-releases/releases/latest)
+
+This link always opens the newest Developer ID signed and Apple notarized build. Download the
+`DevKitty-1.0.0-<build>.zip` asset, unzip it, and move `Devkitty.app` to Applications.
+Website: https://devkitty.app
+
+Older builds are replaced by newer ones. If you were given a link to an older build,
+use the link above.
 
 ## In-app updates
 
-Updater-enabled versions use this HTTPS feed:
+Devkitty updates itself from this HTTPS feed:
 
 https://raw.githubusercontent.com/egor-xyz/devkitty-releases/main/appcast.xml
 
 The app verifies Ed25519 signatures on the feed and update packages. Release
-packages must also be Developer ID signed and notarized. The private update key
+packages are also Developer ID signed and notarized. The private update key
 is never published here.
-
-An empty feed means no installable update has been published. Install the first
-updater-enabled release manually; later releases can update within the app.

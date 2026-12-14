@@ -5,40 +5,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sat, 12 Dec 2026 14:42:37 +0200</pubDate>
-            <sparkle:version>526</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 20:41:01 +0200</pubDate>
+            <sparkle:version>529</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 516–526 since build 515.</p>
-<p><strong>Welcome</strong></p>
+            <description><![CDATA[<p>Builds 527–529 since build 526.</p>
+<p><strong>Fixes</strong></p>
 <ul>
-<li>New users get a short Welcome tab: appearance, extensions, connecting your agents, a feature tour with switches, and a list of everything in Devkitty. Existing users do not see it on update. Open it any time with &quot;Show onboarding&quot; in Cmd+P.</li>
-<li>Devkitty Agent Skill: one switch installs the skill for Claude Code and Codex, so agent sessions can open tabs.</li>
+<li>Closing a split or switching tabs with a video (QuickLook) preview no longer crashes Devkitty.</li>
+</ul>
+<p><strong>Tabs</strong></p>
+<ul>
+<li>Like other terminal apps: closing the last terminal tab closes Devkitty.</li>
+<li>Devkitty always starts with a terminal open.</li>
 </ul>
 <p><strong>Board</strong></p>
 <ul>
-<li>A card goes to Done only when its session says the work is done or the card&#x27;s own pull request is merged. Closing a workspace never moves a card.</li>
-<li>An open pull request from another ticket no longer keeps a card in Need You.</li>
-<li>Sessions can report done with optional follow-ups; they show in the card brief.</li>
-<li>A pull request a session reports gives the card its name right away.</li>
-</ul>
-<p><strong>Browser</strong></p>
-<ul>
-<li>Local HTML files open as real pages: scripts run, and CSS and images from the same folder load.</li>
-<li>Picture in Picture: the video opens on the monitor of its tab, Back to tab works, and a stuck floating video closes by itself.</li>
-<li>The minimized call bar drags from any empty space.</li>
-<li>Split browser panes are not dimmed by default.</li>
-</ul>
-<p><strong>Other</strong></p>
-<ul>
-<li>Markdown preview uses the full width of the pane.</li>
-<li>zmx 1.0.2. Ghostty updated to the 2026-12-07 version. mediaremote-adapter 0.9.1, PostHog 3.98.2.</li>
+<li>Two Board cards for the same GitHub issue now become one card. The open card keeps its sessions and gets the other card&#x27;s issue, links, notes and history. The other card goes to the Trash, so you can restore it.</li>
+<li>Existing duplicates are fixed on the next GitHub sync.</li>
+<li>Adding an issue link to a card merges that issue&#x27;s card into it. Undo brings both cards back.</li>
+<li>Two open cards on one issue are never merged. You see a note instead.</li>
+<li>Board AI now sees cards that share an issue.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build526/DevKitty-1.0.0-526.zip" length="28358178" type="application/octet-stream" sparkle:edSignature="HyMfzVaexAJIGWFRlnlijjxknC+7Zxe8ACtAk/ZRLHyGLOe/ETcbU2JLRt1FEKtNzu311M4U0a9XUlD1AgVqCg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build529/DevKitty-1.0.0-529.zip" length="28508833" type="application/octet-stream" sparkle:edSignature="08PcXDV3b80PPTj4vnJa/zxmmJ7NyAf7ksiKt1DAaMrvKP9JuG9VlRFDpVIsGYOEuyMMRIUB0akTijoiRIVcCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hVVFQ7vjV1lQAEVzEyKhfUInYpJd1OTDqDvKs1oJkI0Fh50G3kSYa3Tg2aLukFkDcXtBvy4kUVf2KNaByk+5AQ==
-length: 2643
+edSignature: zWmOoH3kGWjIdtGiPz1RDReZbaikGporMq+DUj0tkDEOdLIPjpMYraIkcJkEc3eN/j/to2k6nZPvlBGhiAecDg==
+length: 2052
 -->

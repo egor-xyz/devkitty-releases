@@ -5,11 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 16 Dec 2026 21:10:06 +0200</pubDate>
-            <sparkle:version>565</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 21:34:10 +0200</pubDate>
+            <sparkle:version>566</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 530–565 since build 529.</p>
+            <description><![CDATA[<p><strong>New in build 566</strong></p>
+<ul>
+<li>Clicking the empty space below a transcript no longer starts playback. Clicking a line still plays from it.</li>
+<li>The progress checklist names the speech model it prepares, for example Preparing Parakeet Ultra.</li>
+</ul>
+<p><strong>Also new since build 529 (builds 530–565)</strong></p>
 <p><strong>New: Meetings (optional, off by default)</strong></p>
 <ul>
 <li>Record your microphone, or a call&#x27;s audio from your Mac (Meeting mode). Transcripts are made on this Mac with a free speech model you choose and download. Nothing is uploaded by Devkitty.</li>
@@ -33,10 +38,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>A calmer, native AI question window.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build565/DevKitty-1.0.0-565.zip" length="32170568" type="application/octet-stream" sparkle:edSignature="ilxwjUvoWvol/I6BcKVSlO4HZkU5qnVkI5swpSFEX2JiotdIwQKEv7xnygFpeVorUA6eEPXxNIxVexc/a+kfAg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build566/DevKitty-1.0.0-566.zip" length="32172131" type="application/octet-stream" sparkle:edSignature="Q7pJazBgWRS/ODyPzaSsPXhkGdrEb08lIbVMs8z2pDPSYrGh8TxWpfVLzV6cGXB74NZmeVeNbUer5VBAB0MyDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q7QkZgFubgJ9GM9zOLeF3y+wAh/SkeuF6GWFQKrwhp28bR1aUez1ZbHRT8/Wx7fQavEfQLqiCKkX2vyXZp1pCA==
-length: 2814
+edSignature: BQ9jZIByAfLKt/Z5RBj/OCql5h0z6um9lLQutW3daaeFAz7VkA/MDo62HBSLIP5zdRElsIGixBSaa+D+x7/iCw==
+length: 3116
 -->

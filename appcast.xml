@@ -5,33 +5,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 14 Dec 2026 20:41:01 +0200</pubDate>
-            <sparkle:version>529</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 21:10:06 +0200</pubDate>
+            <sparkle:version>565</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Builds 527–529 since build 526.</p>
-<p><strong>Fixes</strong></p>
+            <description><![CDATA[<p>Builds 530–565 since build 529.</p>
+<p><strong>New: Meetings (optional, off by default)</strong></p>
 <ul>
-<li>Closing a split or switching tabs with a video (QuickLook) preview no longer crashes Devkitty.</li>
+<li>Record your microphone, or a call&#x27;s audio from your Mac (Meeting mode). Transcripts are made on this Mac with a free speech model you choose and download. Nothing is uploaded by Devkitty.</li>
+<li>Speakers are told apart (Person 1, Person 2…). Click a name to rename it. Mic recordings are room recordings, including short clips with two people.</li>
+<li>Transcripts read like a dialog. Copy them, with or without timestamps, or export them as text, Markdown or subtitles.</li>
+<li>Optional AI notes with your own Claude or Codex subscription: a summary, action items (add them to Board) and a meeting name. Notes fit any recording, from meetings to voice memos.</li>
+<li>Ask your recording: a small chat under AI notes answers questions and can improve the notes, with Apply and Undo.</li>
+<li>A floating recording bar with a live curve, pause, stop and a Mic / Meeting switch. Call detection can suggest recording.</li>
+<li>Transcribe Again shows a step checklist and also finds speakers.</li>
 </ul>
-<p><strong>Tabs</strong></p>
+<p><strong>Settings</strong></p>
 <ul>
-<li>Like other terminal apps: closing the last terminal tab closes Devkitty.</li>
-<li>Devkitty always starts with a terminal open.</li>
+<li>Settings › General › Reset: reset only settings, or reset Devkitty and remove what it made on this Mac (you choose what to keep).</li>
 </ul>
-<p><strong>Board</strong></p>
+<p><strong>Tabs and Board</strong></p>
 <ul>
-<li>Two Board cards for the same GitHub issue now become one card. The open card keeps its sessions and gets the other card&#x27;s issue, links, notes and history. The other card goes to the Trash, so you can restore it.</li>
-<li>Existing duplicates are fixed on the next GitHub sync.</li>
-<li>Adding an issue link to a card merges that issue&#x27;s card into it. Undo brings both cards back.</li>
-<li>Two open cards on one issue are never merged. You see a note instead.</li>
-<li>Board AI now sees cards that share an issue.</li>
+<li>Glass hover cards for tabs show the title, address and a small picture of the page.</li>
+<li>Board AI names cards in a few plain words about what the session is doing.</li>
+<li>A Board PR chip is green only when the PR is approved.</li>
+<li>Every file preview has Show in Finder.</li>
+<li>A calmer, native AI question window.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build529/DevKitty-1.0.0-529.zip" length="28508833" type="application/octet-stream" sparkle:edSignature="08PcXDV3b80PPTj4vnJa/zxmmJ7NyAf7ksiKt1DAaMrvKP9JuG9VlRFDpVIsGYOEuyMMRIUB0akTijoiRIVcCQ=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build565/DevKitty-1.0.0-565.zip" length="32170568" type="application/octet-stream" sparkle:edSignature="ilxwjUvoWvol/I6BcKVSlO4HZkU5qnVkI5swpSFEX2JiotdIwQKEv7xnygFpeVorUA6eEPXxNIxVexc/a+kfAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zWmOoH3kGWjIdtGiPz1RDReZbaikGporMq+DUj0tkDEOdLIPjpMYraIkcJkEc3eN/j/to2k6nZPvlBGhiAecDg==
-length: 2052
+edSignature: q7QkZgFubgJ9GM9zOLeF3y+wAh/SkeuF6GWFQKrwhp28bR1aUez1ZbHRT8/Wx7fQavEfQLqiCKkX2vyXZp1pCA==
+length: 2814
 -->

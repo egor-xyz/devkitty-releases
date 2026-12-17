@@ -5,16 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 16 Dec 2026 21:34:10 +0200</pubDate>
-            <sparkle:version>566</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 17:03:33 +0200</pubDate>
+            <sparkle:version>569</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>New in build 566</strong></p>
+            <description><![CDATA[<p><strong>New in builds 567–569</strong></p>
+<ul>
+<li>AI notes for a new recording show the Writing notes card until they are ready, then slide in.</li>
+<li>The recording popover says Recording sound when it hears sound, not Waiting for sound.</li>
+<li>A session hover card grows when its branch, model and status arrive, so it never needs a scroll bar.</li>
+<li>Give two speakers the same name and they become one: one chip, one colour, one count. Older meetings are fixed too.</li>
+<li>Right-click a speaker name, in the chips or the transcript, and pick Merge with to join two speakers into one.</li>
+<li>Transcribe Again forgets the old speaker names, because the new pass may number people differently. Your own name stays.</li>
+</ul>
+<p><strong>Also new since build 529 (builds 530–566)</strong></p>
 <ul>
 <li>Clicking the empty space below a transcript no longer starts playback. Clicking a line still plays from it.</li>
 <li>The progress checklist names the speech model it prepares, for example Preparing Parakeet Ultra.</li>
 </ul>
-<p><strong>Also new since build 529 (builds 530–565)</strong></p>
 <p><strong>New: Meetings (optional, off by default)</strong></p>
 <ul>
 <li>Record your microphone, or a call&#x27;s audio from your Mac (Meeting mode). Transcripts are made on this Mac with a free speech model you choose and download. Nothing is uploaded by Devkitty.</li>
@@ -38,10 +46,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>A calmer, native AI question window.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build566/DevKitty-1.0.0-566.zip" length="32172131" type="application/octet-stream" sparkle:edSignature="Q7pJazBgWRS/ODyPzaSsPXhkGdrEb08lIbVMs8z2pDPSYrGh8TxWpfVLzV6cGXB74NZmeVeNbUer5VBAB0MyDg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build569/DevKitty-1.0.0-569.zip" length="32195883" type="application/octet-stream" sparkle:edSignature="KY7HArmeIlk46boFrVEnYmEPcCuuB3z5X5k9QNPhE6PbqVKbjC2PTM0kL4kxz5ar1re0UUTx1+yr2+6TYfWxCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BQ9jZIByAfLKt/Z5RBj/OCql5h0z6um9lLQutW3daaeFAz7VkA/MDo62HBSLIP5zdRElsIGixBSaa+D+x7/iCw==
-length: 3116
+edSignature: 75mSRPPQQNHCh+9Rm9HPX6ackhftkwflGgVB3xwuOoMs1uOF/fgVmDoLtFYml5auVwlRzIQQddaUMqYvCPYVDQ==
+length: 3818
 -->

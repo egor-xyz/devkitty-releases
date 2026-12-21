@@ -5,53 +5,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 17 Dec 2026 19:12:08 +0200</pubDate>
-            <sparkle:version>570</sparkle:version>
+            <pubDate>Mon, 21 Dec 2026 16:35:31 +0200</pubDate>
+            <sparkle:version>592</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>New in build 570</strong></p>
-<ul>
-<li>While you record, the middle of Meetings shows a live sound curve, the time and Stop, not No transcript yet.</li>
-<li>The recording shows once in the list, as the red row at the top. Click it to see the live view.</li>
-</ul>
-<p><strong>Also new since build 529 (builds 530–569)</strong></p>
-<ul>
-<li>AI notes for a new recording show the Writing notes card until they are ready, then slide in.</li>
-<li>The recording popover says Recording sound when it hears sound, not Waiting for sound.</li>
-<li>A session hover card grows when its branch, model and status arrive, so it never needs a scroll bar.</li>
-<li>Give two speakers the same name and they become one: one chip, one colour, one count. Older meetings are fixed too.</li>
-<li>Right-click a speaker name, in the chips or the transcript, and pick Merge with to join two speakers into one.</li>
-<li>Transcribe Again forgets the old speaker names, because the new pass may number people differently. Your own name stays.</li>
-<li>Clicking the empty space below a transcript no longer starts playback. Clicking a line still plays from it.</li>
-<li>The progress checklist names the speech model it prepares, for example Preparing Parakeet Ultra.</li>
-</ul>
-<p><strong>New: Meetings (optional, off by default)</strong></p>
-<ul>
-<li>Record your microphone, or a call&#x27;s audio from your Mac (Meeting mode). Transcripts are made on this Mac with a free speech model you choose and download. Nothing is uploaded by Devkitty.</li>
-<li>Speakers are told apart (Person 1, Person 2…). Click a name to rename it. Mic recordings are room recordings, including short clips with two people.</li>
-<li>Transcripts read like a dialog. Copy them, with or without timestamps, or export them as text, Markdown or subtitles.</li>
-<li>Optional AI notes with your own Claude or Codex subscription: a summary, action items (add them to Board) and a meeting name. Notes fit any recording, from meetings to voice memos.</li>
-<li>Ask your recording: a small chat under AI notes answers questions and can improve the notes, with Apply and Undo.</li>
-<li>A floating recording bar with a live curve, pause, stop and a Mic / Meeting switch. Call detection can suggest recording.</li>
-<li>Transcribe Again shows a step checklist and also finds speakers.</li>
-</ul>
-<p><strong>Settings</strong></p>
-<ul>
-<li>Settings › General › Reset: reset only settings, or reset Devkitty and remove what it made on this Mac (you choose what to keep).</li>
-</ul>
-<p><strong>Tabs and Board</strong></p>
-<ul>
-<li>Glass hover cards for tabs show the title, address and a small picture of the page.</li>
-<li>Board AI names cards in a few plain words about what the session is doing.</li>
-<li>A Board PR chip is green only when the PR is approved.</li>
-<li>Every file preview has Show in Finder.</li>
-<li>A calmer, native AI question window.</li>
-</ul>
+            <description><![CDATA[<p>Fixes &quot;Devkitty is damaged&quot; after unzipping or dragging the app in Finder: the app now contains only plain file names.</p>
+<h3>Build 592: New welcome in three steps</h3><ul><li>Welcome has three steps: theme, then AI provider and speech model, then extensions. Each part says why you need it, and you can skip it.</li><li>Step 2 finds Claude Code and Codex on this Mac and can download the recommended speech model.</li><li>Extension cards play a short preview when you point at them, and show tags such as &quot;Uses your Claude subscription&quot;, &quot;Local model&quot; or &quot;No AI&quot;.</li><li>Turning on Quick AI, Board AI or Meetings AI notes with no AI chosen asks you to pick a provider. Cancel keeps it off.</li><li>A new install opens a window sized to your screen, with a narrower sidebar. The theme tiles always fit.</li><li>Theme files in the app have plain names, so an app unzipped in Finder is no longer reported as damaged. Themes you picked by their old names still work.</li></ul>
+<h3>Build 591: Default AI and tidy Settings</h3><ul><li>AI Providers starts with Default AI: account, provider, model and effort. Quick AI, Board AI and Meetings use it unless you turn off &quot;Use default AI&quot; on their page and pick their own.</li><li>Your current choices stay: an extension that used a different model or account keeps it as its own.</li><li>Changing the model in a Quick AI or Board chat changes only that extension. The Default stays.</li><li>AI Providers also holds the Codex and Cursor Agent switches. Agents Widget only sets how the widget looks.</li><li>Each setting has one place: pane dimming is in Workspaces &amp; Tabs, workflow alerts in Notifications, agent control in Agent Skill. Extension pages show their shortcut and a Change… button that opens Shortcuts.</li><li>Clearer names: Default apps, Color theme, New tabs, History, AI usage, Usage history. Extension pages start with General.</li><li>Dictation has a mic button in the top bar while it is on. Click to talk, click again to insert.</li><li>Claude sessions never print the devkitty-report block. Board AI writes the card report.</li></ul>
+<h3>Build 590: Meetings: no People picker</h3><ul><li>Meetings no longer asks how many people spoke. Devkitty finds the speakers by itself. Transcribe Again always finds them again.</li></ul>
+<h3>Build 589: Show in Finder for every file</h3><ul><li>Every file preview has a Show in Finder button (folder icon) in its top bar, next to Open in External Editor.</li></ul>
+<h3>Build 588: Cleaner Agent Skill page</h3><ul><li>Settings → Agent Skill no longer shows &quot;Show onboarding…&quot;. Open onboarding from Cmd+P › Show onboarding.</li></ul>
+<h3>Build 587: Dictation</h3><ul><li>New extension: Dictation (off by default; turn it on in Extensions). Press Cmd+Shift+M in Devkitty, speak, then press Return or Cmd+Shift+M again. The text goes into the focused terminal or text field. Escape cancels.</li><li>Runs on this Mac with your installed speech model (Local Models). Settings → Dictation: model, language, microphone, sounds, and what happens after: insert, insert and press Return, or copy.</li><li>A small pill shows that Devkitty is listening. Leaving Devkitty while listening cancels.</li><li>Settings → Dictation shows words per minute and time saved. Only counts are kept, never the text.</li><li>Settings sidebar: General (with Permissions, Settings Sync, Updates, Privacy and About), AI &amp; Agents, then Extensions last.</li><li>AI &amp; Agents: AI Providers (Claude Code first, AI usage last), Local Models and Agent Skill. Quick AI, Board AI and Agents Widget are now in Extensions.</li><li>Agent Skill: install or uninstall it for each provider. Every provider gets it by default; one you uninstall stays uninstalled.</li><li>Full Disk Access has its own Permissions page. Privacy has its own page.</li><li>Local Models: a model with a newer version shows Update.</li><li>General: the Editor setting is gone; files open in the Mac&#x27;s default app (never in a terminal). &quot;Browser for links&quot; is now &quot;Open links in&quot;.</li></ul>
+<h3>Build 586: Models in one place, clearer Settings</h3><ul><li>Meetings settings: the speech model is one dropdown with your installed models and Get more models…. Downloads, removal and the language search live only on Local Models.</li><li>Meetings settings: speech model, speaker separation and Google Meet names are one Models section.</li><li>Settings sidebar: wider, so every page name fits. Integrations &amp; Permissions moves to AI &amp; Agents, and Notifications moves to the end of Application.</li></ul>
+<h3>Build 585: Local Models</h3><ul><li>New Settings page: Local Models (also in Cmd+P). Download, cancel or remove speech and speaker models in one place, see how much disk they use, and choose how long a model stays in memory.</li><li>Meetings settings now only pick an installed model. Get… opens Local Models.</li><li>Meetings now share one model service. A model stays loaded between jobs, and idle models unload when the Mac is low on memory.</li><li>Fix: a recording started by call detection now always stops when the call ends, even if the call ends while the recording is still starting.</li></ul>
+<h3>Build 584: More people found in rooms, names from Google Meet</h3><ul><li>Room recordings on Automatic now find many more people: a 10-person room gave 8 people instead of 4. One person alone still shows as one person.</li><li>New setting: Settings → Meetings → Use names from Google Meet. While you record a Meet call open in Devkitty&#x27;s browser, voices get the names of the people talking, with a small Meet mark. Off by default; not yet checked in a live call.</li></ul>
+<h3>Build 583: Many speakers fit</h3><ul><li>With many people in a meeting, the speaker names wrap onto more lines instead of pushing the transcript over the meeting list.</li></ul>
+<h3>Build 582: Slack links open only in Slack</h3><ul><li>Links to a Slack thread reply now open straight in the Slack app at that reply, instead of a web page that asks to open Slack again.</li><li>With Devkitty as the default browser, Slack links clicked in other apps also open in the Slack app.</li></ul>
+<h3>Build 581: Transcribe Again clears the notes panel</h3><ul><li>While a meeting is transcribed again, the AI notes panel hides the old notes (they name the old speakers) and shows a still waiting card. Generate is off until the new transcript is ready.</li></ul>
+<h3>Build 580: How many people spoke</h3><ul><li>Transcribe Again can be told how many people spoke: the People button in the meeting header, or Cmd+P › Meetings: transcribe last meeting again. A room with many people on one microphone is then split into that many speakers. Automatic works as before.</li></ul>
+<h3>Build 579: Downloads show when a file is opening</h3><ul><li>Finished downloads open with a double click, like in Finder; a single click does nothing. The row shows &quot;Opening…&quot; with a small spinner until the file&#x27;s app starts, and opens the file only once.</li><li>Downloading a file that is already in the folder suggests &quot;name (1)&quot; in the save dialog, like Chrome, instead of asking to replace it.</li></ul>
+<h3>Build 578: Downloads list in glass</h3><ul><li>The downloads list uses the same glass look as the other toolbar popovers.</li></ul>
+<h3>Build 577: Notes wait for their turn</h3><ul><li>While a recording is still being transcribed, the AI notes panel shows a still &quot;Notes come after the transcript&quot; card. The writing animation starts only when the notes are really being written.</li></ul>
+<h3>Build 576: Quick terminal closes on a click outside</h3><ul><li>The Quick terminal now closes every time you click outside it or switch to another app, also after a popup inside it was open, right after it opened, or after a resize.</li></ul>
+<h3>Build 575: Clearer downloads list</h3><ul><li>The downloads list has a solid background, larger text and Chrome&#x27;s layout: &quot;327 MB • Done&quot;, or how long ago for older files.</li><li>Hover a finished download for a folder button (Show in Finder) and an open button. The bottom row opens your downloads folder.</li></ul>
+<h3>Build 574: Downloads like Chrome</h3><ul><li>Browser downloads no longer open a download tab. A download icon appears in the top bar, with a ring that moves while files download.</li><li>Click it for the list: open a file, show it in Finder, cancel, retry or remove it, or Clear all. The icon goes away when the list is empty.</li><li>The list opens by itself for 5 seconds when a download starts, and it stays after you quit. Clear all never deletes files.</li><li>Settings › Browser › Downloads: turn off Ask where to save each download to save straight to a folder you choose. Also in Cmd+P.</li></ul>
+<h3>Build 573: Meetings disk space</h3><ul><li>The bottom of the meetings list shows how much disk space recordings and speech models use. Hover it for the total.</li></ul>
+<h3>Build 572: Rename ends on a click outside</h3><ul><li>Click outside a speaker&#x27;s name field to finish renaming. A new name is saved; an empty or unchanged one is dropped.</li></ul>
+<h3>Build 571: Fewer duplicate speakers</h3><ul><li>Merge with now lists the other speakers right in the right-click menu, so it no longer closes when you move the mouse.</li><li>One person is less often split into two speakers in long calls: groups with the same voice join, and short pieces of one voice join that person. A quiet guest with a different voice stays.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build570/DevKitty-1.0.0-570.zip" length="32215956" type="application/octet-stream" sparkle:edSignature="JlhGJ5tCcyyCqggWA3JPH1msag5TQ6J2wPe+gk8rFupJtOtiAnQbffjAfjqlX3fLVxr2ywy1zqkfitTPonsSDw=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build592/DevKitty-1.0.0-592.zip" length="32644044" type="application/octet-stream" sparkle:edSignature="atlaC6Ube6JfRjUe37MC0yKadX8M9tBe2777KU8x5EBKZtM3ko3VFt0nTWrZzt03Cn5RknsIxI+DtF7DXs1uAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8nBfz5wkrFZvFQf8I54IvY+jAbLRvsMC5x42xt23sPoTMHRnGpoWxcGditzCw4v08dGM9AQVmVITnUc4ba/rBA==
-length: 4034
+edSignature: hp+LCiwSTtyr40ZWPghhhXjih2yAb14vn63KkIxk0s/j/q0poc7DmYkKnuOzCorsjsB/RfgzHaY3j5LzeoZfBg==
+length: 10722
 -->

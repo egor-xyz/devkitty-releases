@@ -5,91 +5,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Tue, 22 Dec 2026 13:00:06 +0200</pubDate>
-            <sparkle:version>601</sparkle:version>
+            <pubDate>Tue, 22 Dec 2026 14:51:13 +0200</pubDate>
+            <sparkle:version>605</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Glass widgets that join and move smoothly, Dictation with a small pill, Settings with working back and forward arrows, and a faster Board. Board AI also costs less.</p>
-<h3>Build 601: Smooth Glass widgets, Settings arrows, faster Board</h3>
+            <description><![CDATA[<p>New number animation for the Glass widgets, your account email in the AI widget, a play key that works after a long pause, and no more random text in the terminal when Claude Code shows a picture.</p>
+<h3>Build 605: AI widget items show at once</h3>
 <ul>
-<li>Glass widgets: every digit is now its own wheel that rolls to the new number, with soft edges.</li>
-<li>Glass widgets: opening and closing is one smooth motion. The icon stays, and an attached widget moves along.</li>
-<li>Glass AI widget: when you switch tabs, the other session shows at once, without rolling numbers or a changing size.</li>
-<li>Settings: the back and forward arrows in the title bar work, also when Settings opens right on a sub-page.</li>
-<li>Settings: a double-click on the title bar no longer enlarges the window.</li>
-<li>Settings: a page can no longer stay dark after you open it.</li>
-<li>The Board opens faster, and stays ready after its first open.</li>
+<li>AI widget: when you change the items in &quot;Show in Widget&quot;, Claude Code sessions read their data again at once, for example the PR number. Restart open sessions once to get this.</li>
 </ul>
-<h3>Build 600: Calm widgets while you drag</h3>
+<h3>Build 604: Account email in the AI widget, terminal picture fix</h3>
 <ul>
-<li>When you drag one widget over the other, the other one no longer reacts to the pointer or opens its details card.</li>
-<li>Glass widgets: smaller icons, with more space between the icon and the details.</li>
-<li>Glass widgets have one fixed size. The resize corner, the Size menu and the size settings are only for the gauge themes now.</li>
+<li>AI widget: a new &quot;Account email&quot; item for Claude, Cursor and Codex. It is off by default. Turn it on in Settings, in Cmd+P or with a right-click on the widget.</li>
+<li>AI widget: Codex sessions now also show the plan of the account.</li>
+<li>AI widget menu: &quot;Visible Details&quot; is now &quot;Show in Widget&quot;.</li>
+<li>Claude Code pictures: long random text no longer appears in the terminal instead of a picture.</li>
+<li>Glass widgets: the details card opens only when the pointer is on the widget. Before, it also opened from the empty space beside it.</li>
 </ul>
-<h3>Build 599: Joined Glass widgets have one size, delete all meetings</h3>
+<h3>Build 603: Better rolling numbers, with a switch</h3>
 <ul>
-<li>When you attach one Glass widget to the other, the one you drag smoothly takes the size of the other.</li>
-<li>Meetings: a new … menu next to Record has Delete All Meetings. It asks first and moves them to the macOS Trash. Also in Cmd+P.</li>
-<li>Glass widgets: a widget dropped on or just below the other one connects again. It no longer jumps away.</li>
-<li>Glass AI widget: the model name is calmer, with the same soft color and weight as the account name.</li>
-<li>Settings: the page title and the back and forward buttons are visible in the title bar.</li>
-<li>Settings: only Terminal and Browser have sub-pages. Every other page shows all its settings on one page under subtitles.</li>
-<li>Meetings: &quot;Generate meeting notes automatically&quot; is now a simple on/off switch. When it is off, a meeting without notes shows a Generate button.</li>
+<li>Glass widgets: the number animation is new and follows the well-known NumberFlow design. Digits roll with a soft stop, new digits fade in, and the size of the widget moves together with them.</li>
+<li>Glass widgets: a new &quot;Animate numbers&quot; switch, on by default. The AI widget and System Health each have their own, in Settings and in Cmd+P. When it is off, numbers change at once.</li>
 </ul>
-<h3>Build 598: Readable Glass widgets on a laptop screen</h3>
+<h3>Build 602: Play key for paused music, moving values between tabs</h3>
 <ul>
-<li>Glass widgets keep their text size when you disconnect a monitor. In a narrow window they hide less important details instead.</li>
-</ul>
-<h3>Build 597: Account in the AI pill, window size after an update</h3>
-<ul>
-<li>The AI pill shows the account name for Claude chats. Before, the live report from the terminal had no account and hid it.</li>
-<li>The main window keeps its size after an update or relaunch. If it shrinks by itself during launch, Devkitty puts the saved size back.</li>
-<li>The AI pill keeps its icon on the same end when it joins System Health.</li>
-<li>When you drag one Glass pill to the other, only the pill you drag moves.</li>
-<li>In a narrow window, the AI and System Health Glass pills stack and no longer cover each other.</li>
-</ul>
-<h3>Build 596: Liquid Glass widgets, fast Dictation, new Settings</h3>
-<ul>
-<li>Glass widgets: bring the AI and System Health pills close and they melt into one widget with a divider. Drag one away and the glass stretches and splits. Reduce Motion skips the glide.</li>
-<li>The Simple widget theme is now called Glass, and both pills are lower. Hover the AI pill to see context, limits and cost.</li>
-<li>The AI pill shows your account instead of the session name. Every detail you tick is shown, the menu lists only details that fit the AI in use, and the resize corner sits on the pill.</li>
-<li>Context turns orange from 15% and red from 25% in every widget theme and on the Board.</li>
-<li>Dictation: Automatic now picks Parakeet Ultra when it is installed and knows your language. It answers in about a tenth of a second.</li>
-<li>Dictation: when macOS must prepare a model for the first time, the pill says so and a click cancels. A model you pick in Settings is prepared at once.</li>
-<li>Settings work like macOS System Settings: sub-pages with an arrow, a header for each page, and back and forward buttons. AI Usage has its own page.</li>
-<li>Settings &gt; Terminal: Restore Defaults asks first, and errors show on every sub-page.</li>
-<li>A Claude chat whose worktree folder is gone resumes in the main repository, and a message tells you.</li>
-</ul>
-<h3>Build 595: Toolbar groups, Dictation how-to</h3>
-<ul>
-<li>The top bar has dividers between pull request and Actions buttons, Quick AI, Music and Meetings, and Downloads, Extensions, Notifications and the right panel. All icons have the same gap.</li>
-<li>Settings &gt; Dictation has a &quot;How to use&quot; block. It shows your real shortcut keys and what happens after you dictate. Press Esc to cancel while it listens.</li>
-</ul>
-<h3>Build 594: Raycast-style Dictation pill</h3>
-<ul>
-<li>Dictation shows a small round pill with centred level bars in the graph colour. Quiet sound shows dots.</li>
-<li>With the microphone off, the pill says &quot;Microphone access is off&quot;. Click it to open Privacy &amp; Security &gt; Microphone.</li>
-<li>Nothing heard now says &quot;No speech found&quot;.</li>
-<li>Hotkey fields center their keys. &quot;Use default AI&quot; has a small Change link after the model details.</li>
-<li>Language lists show a clear &quot;Recently used&quot; section.</li>
-</ul>
-<h3>Build 593: Dictation pill, real shortcut fields, Board AI cost limits</h3>
-<ul>
-<li>Dictation shows a small floating pill at the bottom of the screen with only the live mic graph. The mic button in the top bar is gone.</li>
-<li>Dictation starts with Control-A. An unchanged old shortcut moves to Control-A. While Dictation is off, Control-A stays free in terminals.</li>
-<li>Dictation, Quick AI, Quick terminal and GitHub Actions pages use the same shortcut field as the Shortcuts page.</li>
-<li>Dictation has a statistics card with a 14-day words chart, your streak and your best day.</li>
-<li>Board AI costs less: one status report per session every 10 minutes at most, shorter input, and the cheapest Claude model for background work by default. Pick another model in Settings &gt; Board.</li>
-<li>Board AI stops background work after 150 calls a day. Change the limit in Settings &gt; Board. Actions you start are not limited.</li>
-<li>Welcome opens as a tab in your current workspace. Split next to it opens a new tab.</li>
-<li>Welcome step 2 has Model and Effort menus, the full speech model list, aligned cards and a &quot;More below&quot; hint.</li>
-<li>Extension previews in Welcome show small copies of the real screens.</li>
-<li>Cursor live readings in Agents Widget no longer hide behind an Advanced fold.</li>
+<li>The play key on your keyboard starts a song or video again after a long pause, also when its tab is not on screen. Before, the key went to another app after 10 seconds.</li>
+<li>Glass AI widget: when you switch tabs, the numbers and the size move from the old values to the new ones.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build601/DevKitty-1.0.0-601.zip" length="32933780" type="application/octet-stream" sparkle:edSignature="teuQccHtiYYagDospEw4pU+sKrMxrCEOP7Q37X06kndtF983OUiUGiGd+KC5dhzn0aBgL2sxMuC4EnF00Ae8AA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build605/DevKitty-1.0.0-605.zip" length="32963743" type="application/octet-stream" sparkle:edSignature="/W/4XfOieg0yFzP2rf8V+eEF7Jnnr7l5EGPuECNIh/rFtmaNe5qftN6DycTIh2YeNG/mbZdC6b690jtBlHoMAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zwJ9wrT1p3J2ed9MpA8zy2vM4DGiVMOmn9CNtBib3NGZOBgIjgLDXMQeFwlWb7eiRbujspJqAnOuzPJq9YpyAw==
-length: 7943
+edSignature: bvYEqODLyP0JhNpgKsiSjmLGDZ1sdQF/krzDkqPVYsuyxUY/30tQTyl7uSdVOwrUo9v//Y94IXBhwqh+aWuFAg==
+length: 3096
 -->

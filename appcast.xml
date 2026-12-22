@@ -5,35 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Tue, 22 Dec 2026 21:30:13 +0200</pubDate>
-            <sparkle:version>618</sparkle:version>
+            <pubDate>Tue, 22 Dec 2026 22:20:43 +0200</pubDate>
+            <sparkle:version>621</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Glass widgets join like water, tab names and icons work without the Board, and AI agents can open and close tabs for you.</p>
-<h3>Glass widgets</h3>
+            <description><![CDATA[<p>You can now choose the AI for tab names and icons, every AI feature has one simple Provider menu, and AI Usage shows how many tokens each feature uses.</p>
+<h3>AI provider</h3>
 <ul>
-<li>Two widgets join from the left or the right with a water effect: small drops, a thin thread, then one glass. Reduce Motion turns the swing off.</li>
-<li>Pull two joined widgets apart and they stay apart. You can put one under the other and they do not join.</li>
-<li>Drag the line between two joined widgets to move both together.</li>
-<li>The System Health widget keeps one width when the numbers change, and the space between CPU, RAM and Disk is even.</li>
-<li>When you go to another tab, the glass changes its size together with the text, and old text goes away before new text comes.</li>
-<li>New installs start with the Glass theme. Your present theme stays as it is.</li>
+<li>One Provider menu chooses the AI of a feature: Default AI, Claude or Codex, and in Quick AI also Cursor. It is the same in Quick AI, Board AI, Meetings and tab names.</li>
+<li>Account, Model and Effort show only when you choose a provider for that feature.</li>
 </ul>
 <h3>Tab names and icons</h3>
 <ul>
-<li>Automatic tab names and icons are now a feature of their own, in Settings › Terminal. They work with Board AI off and with the Board off. Your old choice is kept.</li>
-<li>They have their own limit of AI calls for each day, 50 at the start. You can change it.</li>
-<li>AI Rename and AI Icon also work with the Board off.</li>
+<li>Settings now shows at once that AI makes the names and icons, and that they use your own Claude or Codex plan.</li>
+<li>You can choose another provider, account, model and effort for them. With Default AI, Claude uses its small Haiku model.</li>
+<li>With no Claude or Codex account, the switches are off. They come back when you add an account.</li>
 </ul>
-<h3>For AI agents in a terminal</h3>
+<h3>AI Usage</h3>
 <ul>
-<li>devkitty tabs shows the open tabs, and devkitty close closes a tab. It works like Command-W: you see the normal message only when something still runs in the tab.</li>
-<li>devkitty new-terminal, split and browser have --background: the tab opens and its command starts, and you stay in your tab.</li>
+<li>See how many tokens each Devkitty feature uses, with its share and cost.</li>
+<li>Meetings has its own line. Before, it was a part of Board AI.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build618/DevKitty-1.0.0-618.zip" length="33044191" type="application/octet-stream" sparkle:edSignature="Sb5xgVqZeVCFSaOi9ysjbKj/9MzkTisMYEfHhUKYMJqus1uHRt/2Q6giDKTNu8PQv6UNoQWkU00S2GAowIMFBQ=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build621/DevKitty-1.0.0-621.zip" length="33065454" type="application/octet-stream" sparkle:edSignature="7qbZecKvmslnNER/krmC9Ijapv0QLgMJ8UhoHBt5Ym4mrjWu6MasyDY8LL61fjaz8BY+N7foG0+ZDNaiEYlmBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cS0SJtReKIMsADRtH7D2lfq4fbjnodPJeWCGRVh3bBizCiJZJ+rYznIB4YpY4hpLdnsQGvw2F4j4iYdm13+EDA==
-length: 2688
+edSignature: Mb7xumx8z3PzdaDSfN2EZSZ4yC01glZ7Xi2tvBYJa8+YgsBAtlx5wpyNVRpzkiou6Wa/9QuTzhCsHYiHgcTZCw==
+length: 2150
 -->

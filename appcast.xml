@@ -5,37 +5,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Tue, 22 Dec 2026 14:51:13 +0200</pubDate>
-            <sparkle:version>605</sparkle:version>
+            <pubDate>Tue, 22 Dec 2026 21:30:13 +0200</pubDate>
+            <sparkle:version>618</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>New number animation for the Glass widgets, your account email in the AI widget, a play key that works after a long pause, and no more random text in the terminal when Claude Code shows a picture.</p>
-<h3>Build 605: AI widget items show at once</h3>
+            <description><![CDATA[<p>Glass widgets join like water, tab names and icons work without the Board, and AI agents can open and close tabs for you.</p>
+<h3>Glass widgets</h3>
 <ul>
-<li>AI widget: when you change the items in &quot;Show in Widget&quot;, Claude Code sessions read their data again at once, for example the PR number. Restart open sessions once to get this.</li>
+<li>Two widgets join from the left or the right with a water effect: small drops, a thin thread, then one glass. Reduce Motion turns the swing off.</li>
+<li>Pull two joined widgets apart and they stay apart. You can put one under the other and they do not join.</li>
+<li>Drag the line between two joined widgets to move both together.</li>
+<li>The System Health widget keeps one width when the numbers change, and the space between CPU, RAM and Disk is even.</li>
+<li>When you go to another tab, the glass changes its size together with the text, and old text goes away before new text comes.</li>
+<li>New installs start with the Glass theme. Your present theme stays as it is.</li>
 </ul>
-<h3>Build 604: Account email in the AI widget, terminal picture fix</h3>
+<h3>Tab names and icons</h3>
 <ul>
-<li>AI widget: a new &quot;Account email&quot; item for Claude, Cursor and Codex. It is off by default. Turn it on in Settings, in Cmd+P or with a right-click on the widget.</li>
-<li>AI widget: Codex sessions now also show the plan of the account.</li>
-<li>AI widget menu: &quot;Visible Details&quot; is now &quot;Show in Widget&quot;.</li>
-<li>Claude Code pictures: long random text no longer appears in the terminal instead of a picture.</li>
-<li>Glass widgets: the details card opens only when the pointer is on the widget. Before, it also opened from the empty space beside it.</li>
+<li>Automatic tab names and icons are now a feature of their own, in Settings › Terminal. They work with Board AI off and with the Board off. Your old choice is kept.</li>
+<li>They have their own limit of AI calls for each day, 50 at the start. You can change it.</li>
+<li>AI Rename and AI Icon also work with the Board off.</li>
 </ul>
-<h3>Build 603: Better rolling numbers, with a switch</h3>
+<h3>For AI agents in a terminal</h3>
 <ul>
-<li>Glass widgets: the number animation is new and follows the well-known NumberFlow design. Digits roll with a soft stop, new digits fade in, and the size of the widget moves together with them.</li>
-<li>Glass widgets: a new &quot;Animate numbers&quot; switch, on by default. The AI widget and System Health each have their own, in Settings and in Cmd+P. When it is off, numbers change at once.</li>
-</ul>
-<h3>Build 602: Play key for paused music, moving values between tabs</h3>
-<ul>
-<li>The play key on your keyboard starts a song or video again after a long pause, also when its tab is not on screen. Before, the key went to another app after 10 seconds.</li>
-<li>Glass AI widget: when you switch tabs, the numbers and the size move from the old values to the new ones.</li>
+<li>devkitty tabs shows the open tabs, and devkitty close closes a tab. It works like Command-W: you see the normal message only when something still runs in the tab.</li>
+<li>devkitty new-terminal, split and browser have --background: the tab opens and its command starts, and you stay in your tab.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build605/DevKitty-1.0.0-605.zip" length="32963743" type="application/octet-stream" sparkle:edSignature="/W/4XfOieg0yFzP2rf8V+eEF7Jnnr7l5EGPuECNIh/rFtmaNe5qftN6DycTIh2YeNG/mbZdC6b690jtBlHoMAg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build618/DevKitty-1.0.0-618.zip" length="33044191" type="application/octet-stream" sparkle:edSignature="Sb5xgVqZeVCFSaOi9ysjbKj/9MzkTisMYEfHhUKYMJqus1uHRt/2Q6giDKTNu8PQv6UNoQWkU00S2GAowIMFBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bvYEqODLyP0JhNpgKsiSjmLGDZ1sdQF/krzDkqPVYsuyxUY/30tQTyl7uSdVOwrUo9v//Y94IXBhwqh+aWuFAg==
-length: 3096
+edSignature: cS0SJtReKIMsADRtH7D2lfq4fbjnodPJeWCGRVh3bBizCiJZJ+rYznIB4YpY4hpLdnsQGvw2F4j4iYdm13+EDA==
+length: 2688
 -->

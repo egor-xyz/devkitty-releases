@@ -5,38 +5,91 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 21 Dec 2026 16:35:31 +0200</pubDate>
-            <sparkle:version>592</sparkle:version>
+            <pubDate>Tue, 22 Dec 2026 13:00:06 +0200</pubDate>
+            <sparkle:version>601</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Fixes &quot;Devkitty is damaged&quot; after unzipping or dragging the app in Finder: the app now contains only plain file names.</p>
-<h3>Build 592: New welcome in three steps</h3><ul><li>Welcome has three steps: theme, then AI provider and speech model, then extensions. Each part says why you need it, and you can skip it.</li><li>Step 2 finds Claude Code and Codex on this Mac and can download the recommended speech model.</li><li>Extension cards play a short preview when you point at them, and show tags such as &quot;Uses your Claude subscription&quot;, &quot;Local model&quot; or &quot;No AI&quot;.</li><li>Turning on Quick AI, Board AI or Meetings AI notes with no AI chosen asks you to pick a provider. Cancel keeps it off.</li><li>A new install opens a window sized to your screen, with a narrower sidebar. The theme tiles always fit.</li><li>Theme files in the app have plain names, so an app unzipped in Finder is no longer reported as damaged. Themes you picked by their old names still work.</li></ul>
-<h3>Build 591: Default AI and tidy Settings</h3><ul><li>AI Providers starts with Default AI: account, provider, model and effort. Quick AI, Board AI and Meetings use it unless you turn off &quot;Use default AI&quot; on their page and pick their own.</li><li>Your current choices stay: an extension that used a different model or account keeps it as its own.</li><li>Changing the model in a Quick AI or Board chat changes only that extension. The Default stays.</li><li>AI Providers also holds the Codex and Cursor Agent switches. Agents Widget only sets how the widget looks.</li><li>Each setting has one place: pane dimming is in Workspaces &amp; Tabs, workflow alerts in Notifications, agent control in Agent Skill. Extension pages show their shortcut and a Change… button that opens Shortcuts.</li><li>Clearer names: Default apps, Color theme, New tabs, History, AI usage, Usage history. Extension pages start with General.</li><li>Dictation has a mic button in the top bar while it is on. Click to talk, click again to insert.</li><li>Claude sessions never print the devkitty-report block. Board AI writes the card report.</li></ul>
-<h3>Build 590: Meetings: no People picker</h3><ul><li>Meetings no longer asks how many people spoke. Devkitty finds the speakers by itself. Transcribe Again always finds them again.</li></ul>
-<h3>Build 589: Show in Finder for every file</h3><ul><li>Every file preview has a Show in Finder button (folder icon) in its top bar, next to Open in External Editor.</li></ul>
-<h3>Build 588: Cleaner Agent Skill page</h3><ul><li>Settings → Agent Skill no longer shows &quot;Show onboarding…&quot;. Open onboarding from Cmd+P › Show onboarding.</li></ul>
-<h3>Build 587: Dictation</h3><ul><li>New extension: Dictation (off by default; turn it on in Extensions). Press Cmd+Shift+M in Devkitty, speak, then press Return or Cmd+Shift+M again. The text goes into the focused terminal or text field. Escape cancels.</li><li>Runs on this Mac with your installed speech model (Local Models). Settings → Dictation: model, language, microphone, sounds, and what happens after: insert, insert and press Return, or copy.</li><li>A small pill shows that Devkitty is listening. Leaving Devkitty while listening cancels.</li><li>Settings → Dictation shows words per minute and time saved. Only counts are kept, never the text.</li><li>Settings sidebar: General (with Permissions, Settings Sync, Updates, Privacy and About), AI &amp; Agents, then Extensions last.</li><li>AI &amp; Agents: AI Providers (Claude Code first, AI usage last), Local Models and Agent Skill. Quick AI, Board AI and Agents Widget are now in Extensions.</li><li>Agent Skill: install or uninstall it for each provider. Every provider gets it by default; one you uninstall stays uninstalled.</li><li>Full Disk Access has its own Permissions page. Privacy has its own page.</li><li>Local Models: a model with a newer version shows Update.</li><li>General: the Editor setting is gone; files open in the Mac&#x27;s default app (never in a terminal). &quot;Browser for links&quot; is now &quot;Open links in&quot;.</li></ul>
-<h3>Build 586: Models in one place, clearer Settings</h3><ul><li>Meetings settings: the speech model is one dropdown with your installed models and Get more models…. Downloads, removal and the language search live only on Local Models.</li><li>Meetings settings: speech model, speaker separation and Google Meet names are one Models section.</li><li>Settings sidebar: wider, so every page name fits. Integrations &amp; Permissions moves to AI &amp; Agents, and Notifications moves to the end of Application.</li></ul>
-<h3>Build 585: Local Models</h3><ul><li>New Settings page: Local Models (also in Cmd+P). Download, cancel or remove speech and speaker models in one place, see how much disk they use, and choose how long a model stays in memory.</li><li>Meetings settings now only pick an installed model. Get… opens Local Models.</li><li>Meetings now share one model service. A model stays loaded between jobs, and idle models unload when the Mac is low on memory.</li><li>Fix: a recording started by call detection now always stops when the call ends, even if the call ends while the recording is still starting.</li></ul>
-<h3>Build 584: More people found in rooms, names from Google Meet</h3><ul><li>Room recordings on Automatic now find many more people: a 10-person room gave 8 people instead of 4. One person alone still shows as one person.</li><li>New setting: Settings → Meetings → Use names from Google Meet. While you record a Meet call open in Devkitty&#x27;s browser, voices get the names of the people talking, with a small Meet mark. Off by default; not yet checked in a live call.</li></ul>
-<h3>Build 583: Many speakers fit</h3><ul><li>With many people in a meeting, the speaker names wrap onto more lines instead of pushing the transcript over the meeting list.</li></ul>
-<h3>Build 582: Slack links open only in Slack</h3><ul><li>Links to a Slack thread reply now open straight in the Slack app at that reply, instead of a web page that asks to open Slack again.</li><li>With Devkitty as the default browser, Slack links clicked in other apps also open in the Slack app.</li></ul>
-<h3>Build 581: Transcribe Again clears the notes panel</h3><ul><li>While a meeting is transcribed again, the AI notes panel hides the old notes (they name the old speakers) and shows a still waiting card. Generate is off until the new transcript is ready.</li></ul>
-<h3>Build 580: How many people spoke</h3><ul><li>Transcribe Again can be told how many people spoke: the People button in the meeting header, or Cmd+P › Meetings: transcribe last meeting again. A room with many people on one microphone is then split into that many speakers. Automatic works as before.</li></ul>
-<h3>Build 579: Downloads show when a file is opening</h3><ul><li>Finished downloads open with a double click, like in Finder; a single click does nothing. The row shows &quot;Opening…&quot; with a small spinner until the file&#x27;s app starts, and opens the file only once.</li><li>Downloading a file that is already in the folder suggests &quot;name (1)&quot; in the save dialog, like Chrome, instead of asking to replace it.</li></ul>
-<h3>Build 578: Downloads list in glass</h3><ul><li>The downloads list uses the same glass look as the other toolbar popovers.</li></ul>
-<h3>Build 577: Notes wait for their turn</h3><ul><li>While a recording is still being transcribed, the AI notes panel shows a still &quot;Notes come after the transcript&quot; card. The writing animation starts only when the notes are really being written.</li></ul>
-<h3>Build 576: Quick terminal closes on a click outside</h3><ul><li>The Quick terminal now closes every time you click outside it or switch to another app, also after a popup inside it was open, right after it opened, or after a resize.</li></ul>
-<h3>Build 575: Clearer downloads list</h3><ul><li>The downloads list has a solid background, larger text and Chrome&#x27;s layout: &quot;327 MB • Done&quot;, or how long ago for older files.</li><li>Hover a finished download for a folder button (Show in Finder) and an open button. The bottom row opens your downloads folder.</li></ul>
-<h3>Build 574: Downloads like Chrome</h3><ul><li>Browser downloads no longer open a download tab. A download icon appears in the top bar, with a ring that moves while files download.</li><li>Click it for the list: open a file, show it in Finder, cancel, retry or remove it, or Clear all. The icon goes away when the list is empty.</li><li>The list opens by itself for 5 seconds when a download starts, and it stays after you quit. Clear all never deletes files.</li><li>Settings › Browser › Downloads: turn off Ask where to save each download to save straight to a folder you choose. Also in Cmd+P.</li></ul>
-<h3>Build 573: Meetings disk space</h3><ul><li>The bottom of the meetings list shows how much disk space recordings and speech models use. Hover it for the total.</li></ul>
-<h3>Build 572: Rename ends on a click outside</h3><ul><li>Click outside a speaker&#x27;s name field to finish renaming. A new name is saved; an empty or unchanged one is dropped.</li></ul>
-<h3>Build 571: Fewer duplicate speakers</h3><ul><li>Merge with now lists the other speakers right in the right-click menu, so it no longer closes when you move the mouse.</li><li>One person is less often split into two speakers in long calls: groups with the same voice join, and short pieces of one voice join that person. A quiet guest with a different voice stays.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build592/DevKitty-1.0.0-592.zip" length="32644044" type="application/octet-stream" sparkle:edSignature="atlaC6Ube6JfRjUe37MC0yKadX8M9tBe2777KU8x5EBKZtM3ko3VFt0nTWrZzt03Cn5RknsIxI+DtF7DXs1uAg=="></enclosure>
+            <description><![CDATA[<p>Glass widgets that join and move smoothly, Dictation with a small pill, Settings with working back and forward arrows, and a faster Board. Board AI also costs less.</p>
+<h3>Build 601: Smooth Glass widgets, Settings arrows, faster Board</h3>
+<ul>
+<li>Glass widgets: every digit is now its own wheel that rolls to the new number, with soft edges.</li>
+<li>Glass widgets: opening and closing is one smooth motion. The icon stays, and an attached widget moves along.</li>
+<li>Glass AI widget: when you switch tabs, the other session shows at once, without rolling numbers or a changing size.</li>
+<li>Settings: the back and forward arrows in the title bar work, also when Settings opens right on a sub-page.</li>
+<li>Settings: a double-click on the title bar no longer enlarges the window.</li>
+<li>Settings: a page can no longer stay dark after you open it.</li>
+<li>The Board opens faster, and stays ready after its first open.</li>
+</ul>
+<h3>Build 600: Calm widgets while you drag</h3>
+<ul>
+<li>When you drag one widget over the other, the other one no longer reacts to the pointer or opens its details card.</li>
+<li>Glass widgets: smaller icons, with more space between the icon and the details.</li>
+<li>Glass widgets have one fixed size. The resize corner, the Size menu and the size settings are only for the gauge themes now.</li>
+</ul>
+<h3>Build 599: Joined Glass widgets have one size, delete all meetings</h3>
+<ul>
+<li>When you attach one Glass widget to the other, the one you drag smoothly takes the size of the other.</li>
+<li>Meetings: a new … menu next to Record has Delete All Meetings. It asks first and moves them to the macOS Trash. Also in Cmd+P.</li>
+<li>Glass widgets: a widget dropped on or just below the other one connects again. It no longer jumps away.</li>
+<li>Glass AI widget: the model name is calmer, with the same soft color and weight as the account name.</li>
+<li>Settings: the page title and the back and forward buttons are visible in the title bar.</li>
+<li>Settings: only Terminal and Browser have sub-pages. Every other page shows all its settings on one page under subtitles.</li>
+<li>Meetings: &quot;Generate meeting notes automatically&quot; is now a simple on/off switch. When it is off, a meeting without notes shows a Generate button.</li>
+</ul>
+<h3>Build 598: Readable Glass widgets on a laptop screen</h3>
+<ul>
+<li>Glass widgets keep their text size when you disconnect a monitor. In a narrow window they hide less important details instead.</li>
+</ul>
+<h3>Build 597: Account in the AI pill, window size after an update</h3>
+<ul>
+<li>The AI pill shows the account name for Claude chats. Before, the live report from the terminal had no account and hid it.</li>
+<li>The main window keeps its size after an update or relaunch. If it shrinks by itself during launch, Devkitty puts the saved size back.</li>
+<li>The AI pill keeps its icon on the same end when it joins System Health.</li>
+<li>When you drag one Glass pill to the other, only the pill you drag moves.</li>
+<li>In a narrow window, the AI and System Health Glass pills stack and no longer cover each other.</li>
+</ul>
+<h3>Build 596: Liquid Glass widgets, fast Dictation, new Settings</h3>
+<ul>
+<li>Glass widgets: bring the AI and System Health pills close and they melt into one widget with a divider. Drag one away and the glass stretches and splits. Reduce Motion skips the glide.</li>
+<li>The Simple widget theme is now called Glass, and both pills are lower. Hover the AI pill to see context, limits and cost.</li>
+<li>The AI pill shows your account instead of the session name. Every detail you tick is shown, the menu lists only details that fit the AI in use, and the resize corner sits on the pill.</li>
+<li>Context turns orange from 15% and red from 25% in every widget theme and on the Board.</li>
+<li>Dictation: Automatic now picks Parakeet Ultra when it is installed and knows your language. It answers in about a tenth of a second.</li>
+<li>Dictation: when macOS must prepare a model for the first time, the pill says so and a click cancels. A model you pick in Settings is prepared at once.</li>
+<li>Settings work like macOS System Settings: sub-pages with an arrow, a header for each page, and back and forward buttons. AI Usage has its own page.</li>
+<li>Settings &gt; Terminal: Restore Defaults asks first, and errors show on every sub-page.</li>
+<li>A Claude chat whose worktree folder is gone resumes in the main repository, and a message tells you.</li>
+</ul>
+<h3>Build 595: Toolbar groups, Dictation how-to</h3>
+<ul>
+<li>The top bar has dividers between pull request and Actions buttons, Quick AI, Music and Meetings, and Downloads, Extensions, Notifications and the right panel. All icons have the same gap.</li>
+<li>Settings &gt; Dictation has a &quot;How to use&quot; block. It shows your real shortcut keys and what happens after you dictate. Press Esc to cancel while it listens.</li>
+</ul>
+<h3>Build 594: Raycast-style Dictation pill</h3>
+<ul>
+<li>Dictation shows a small round pill with centred level bars in the graph colour. Quiet sound shows dots.</li>
+<li>With the microphone off, the pill says &quot;Microphone access is off&quot;. Click it to open Privacy &amp; Security &gt; Microphone.</li>
+<li>Nothing heard now says &quot;No speech found&quot;.</li>
+<li>Hotkey fields center their keys. &quot;Use default AI&quot; has a small Change link after the model details.</li>
+<li>Language lists show a clear &quot;Recently used&quot; section.</li>
+</ul>
+<h3>Build 593: Dictation pill, real shortcut fields, Board AI cost limits</h3>
+<ul>
+<li>Dictation shows a small floating pill at the bottom of the screen with only the live mic graph. The mic button in the top bar is gone.</li>
+<li>Dictation starts with Control-A. An unchanged old shortcut moves to Control-A. While Dictation is off, Control-A stays free in terminals.</li>
+<li>Dictation, Quick AI, Quick terminal and GitHub Actions pages use the same shortcut field as the Shortcuts page.</li>
+<li>Dictation has a statistics card with a 14-day words chart, your streak and your best day.</li>
+<li>Board AI costs less: one status report per session every 10 minutes at most, shorter input, and the cheapest Claude model for background work by default. Pick another model in Settings &gt; Board.</li>
+<li>Board AI stops background work after 150 calls a day. Change the limit in Settings &gt; Board. Actions you start are not limited.</li>
+<li>Welcome opens as a tab in your current workspace. Split next to it opens a new tab.</li>
+<li>Welcome step 2 has Model and Effort menus, the full speech model list, aligned cards and a &quot;More below&quot; hint.</li>
+<li>Extension previews in Welcome show small copies of the real screens.</li>
+<li>Cursor live readings in Agents Widget no longer hide behind an Advanced fold.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build601/DevKitty-1.0.0-601.zip" length="32933780" type="application/octet-stream" sparkle:edSignature="teuQccHtiYYagDospEw4pU+sKrMxrCEOP7Q37X06kndtF983OUiUGiGd+KC5dhzn0aBgL2sxMuC4EnF00Ae8AA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hp+LCiwSTtyr40ZWPghhhXjih2yAb14vn63KkIxk0s/j/q0poc7DmYkKnuOzCorsjsB/RfgzHaY3j5LzeoZfBg==
-length: 10722
+edSignature: zwJ9wrT1p3J2ed9MpA8zy2vM4DGiVMOmn9CNtBib3NGZOBgIjgLDXMQeFwlWb7eiRbujspJqAnOuzPJq9YpyAw==
+length: 7943
 -->

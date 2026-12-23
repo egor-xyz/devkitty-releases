@@ -5,31 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Tue, 22 Dec 2026 22:20:43 +0200</pubDate>
-            <sparkle:version>621</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 09:48:34 +0200</pubDate>
+            <sparkle:version>625</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>You can now choose the AI for tab names and icons, every AI feature has one simple Provider menu, and AI Usage shows how many tokens each feature uses.</p>
-<h3>AI provider</h3>
+            <description><![CDATA[<p>Devkitty does less work in the background, and the Board keeps your text safe.</p>
+<h3>Less background work</h3>
 <ul>
-<li>One Provider menu chooses the AI of a feature: Default AI, Claude or Codex, and in Quick AI also Cursor. It is the same in Quick AI, Board AI, Meetings and tab names.</li>
-<li>Account, Model and Effort show only when you choose a provider for that feature.</li>
+<li>Tab names, agent spinners and pull requests make the app work less while your agents run.</li>
+<li>The Board gives its memory back when you do not open it for 5 minutes. The next time you open it takes a little longer once. An open card, a half-written new card or open memory notes keep it as it is.</li>
+<li>While you work in another tab, a Board AI reply is no longer drawn in the background.</li>
+<li>The small spinner in tab names on Board cards no longer turns.</li>
 </ul>
-<h3>Tab names and icons</h3>
+<h3>Board</h3>
 <ul>
-<li>Settings now shows at once that AI makes the names and icons, and that they use your own Claude or Codex plan.</li>
-<li>You can choose another provider, account, model and effort for them. With Default AI, Claude uses its small Haiku model.</li>
-<li>With no Claude or Codex account, the switches are off. They come back when you add an account.</li>
+<li>A title that you type is saved when you close the card or open another card.</li>
+<li>The checklist button keeps the description that Board AI wrote.</li>
+<li>A paste that is too long is refused with a message. Before, it cut the end of your text.</li>
+<li>When a save fails, Devkitty tries again, also when you quit.</li>
+<li>A card no longer shows the picture of another card.</li>
 </ul>
-<h3>AI Usage</h3>
-<ul>
-<li>See how many tokens each Devkitty feature uses, with its share and cost.</li>
-<li>Meetings has its own line. Before, it was a part of Board AI.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build621/DevKitty-1.0.0-621.zip" length="33065454" type="application/octet-stream" sparkle:edSignature="7qbZecKvmslnNER/krmC9Ijapv0QLgMJ8UhoHBt5Ym4mrjWu6MasyDY8LL61fjaz8BY+N7foG0+ZDNaiEYlmBg=="></enclosure>
+]]></description>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build625/DevKitty-1.0.0-625.zip" length="32747818" type="application/octet-stream" sparkle:edSignature="NQHVu2RYHwxtiBE8Snosrq6asDnzVXxp1Zl1pInULXRWWaotHipKuEpf7LRYKh+6TqpOk6fbNFe+rHGaS7zJBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Mb7xumx8z3PzdaDSfN2EZSZ4yC01glZ7Xi2tvBYJa8+YgsBAtlx5wpyNVRpzkiou6Wa/9QuTzhCsHYiHgcTZCw==
-length: 2150
+edSignature: uGUW5D7SLzKopvv9NvCFG20IN4KxtJ/iOUflCBNFPU/XWw+T1+jun0prSM625wdkVNIrKk86Z1ntZO1J72mUCQ==
+length: 2136
 -->

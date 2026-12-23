@@ -5,31 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 09:48:34 +0200</pubDate>
-            <sparkle:version>625</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 11:21:38 +0200</pubDate>
+            <sparkle:version>626</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Devkitty does less work in the background, and the Board keeps your text safe.</p>
-<h3>Less background work</h3>
+            <description><![CDATA[<p>One click is now enough to answer a question from Claude.</p>
+<h3>Question window</h3>
 <ul>
-<li>Tab names, agent spinners and pull requests make the app work less while your agents run.</li>
-<li>The Board gives its memory back when you do not open it for 5 minutes. The next time you open it takes a little longer once. An open card, a half-written new card or open memory notes keep it as it is.</li>
-<li>While you work in another tab, a Board AI reply is no longer drawn in the background.</li>
-<li>The small spinner in tab names on Board cards no longer turns.</li>
-</ul>
-<h3>Board</h3>
-<ul>
-<li>A title that you type is saved when you close the card or open another card.</li>
-<li>The checklist button keeps the description that Board AI wrote.</li>
-<li>A paste that is too long is refused with a message. Before, it cut the end of your text.</li>
-<li>When a save fails, Devkitty tries again, also when you quit.</li>
-<li>A card no longer shows the picture of another card.</li>
+<li>The first click on Yes, No or Submit works, also when the window was not active. Before, it could need a few clicks.</li>
+<li>A new question still ignores clicks for a short moment, so a double-click cannot approve the next command.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build625/DevKitty-1.0.0-625.zip" length="32747818" type="application/octet-stream" sparkle:edSignature="NQHVu2RYHwxtiBE8Snosrq6asDnzVXxp1Zl1pInULXRWWaotHipKuEpf7LRYKh+6TqpOk6fbNFe+rHGaS7zJBw=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build626/DevKitty-1.0.0-626.zip" length="32750069" type="application/octet-stream" sparkle:edSignature="uhi4wffK9wu/+qo2IzItg3Qo08L2mhohv5tPYxWJ0EwhJNT55S00PeWoc2Zfa5zkqrEa1826CHKoa1rg1MyNDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uGUW5D7SLzKopvv9NvCFG20IN4KxtJ/iOUflCBNFPU/XWw+T1+jun0prSM625wdkVNIrKk86Z1ntZO1J72mUCQ==
-length: 2136
+edSignature: sr8ifWI+RkyfZ+VFDpv10+3366u+DNspCy7budsLzz2aymcaOZ5R6m1s9Ur4zP4HoZMby4unZIqFnbCakFI2Aw==
+length: 1461
 -->

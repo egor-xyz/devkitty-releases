@@ -5,21 +5,48 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 11:21:38 +0200</pubDate>
-            <sparkle:version>626</sparkle:version>
+            <pubDate>Fri, 25 Dec 2026 10:25:01 +0200</pubDate>
+            <sparkle:version>636</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>One click is now enough to answer a question from Claude.</p>
-<h3>Question window</h3>
+            <description><![CDATA[<p>New Weather widget, a glass music player, and widgets that join each other like water.</p>
+<h3>Weather</h3>
 <ul>
-<li>The first click on Yes, No or Submit works, also when the window was not active. Before, it could need a few clicks.</li>
-<li>A new question still ignores clicks for a short moment, so a double-click cannot approve the next command.</li>
+<li>Weather is a new extension. It is off by default: turn it on in Settings &gt; Extensions or with Command-P.</li>
+<li>It has two looks: Glass, a small widget with the temperature, and Icon, only a moving 3D icon.</li>
+<li>Point at it or click it to see the next hours and days. Use your current location or choose a city.</li>
+<li>Data from MET Norway, licence CC BY 4.0. Your place is rounded to about 1 km. There are no weather alerts.</li>
+</ul>
+<h3>Music</h3>
+<ul>
+<li>Mini Player has a new theme, Glass: a small widget with the song and the artist. It follows Apple Music, Spotify, YouTube Music and other apps.</li>
+<li>Rest the pointer on it to open the music card with previous, pause and next.</li>
+</ul>
+<h3>Widgets</h3>
+<ul>
+<li>The Glass widgets AI, System Health, Weather and Mini Player join each other in any order. Drop one between two others, and it joins both.</li>
+<li>Pull a widget out of a row, and the row closes like water. The other widgets stay where you put them.</li>
+<li>A row keeps its outer end in place when a widget opens or closes.</li>
+<li>Command-P: Hide All Widgets and Show All Widgets.</li>
+<li>The AI widget shows the context as a percentage only, and its numbers in a new Claude Code tab are no longer late.</li>
+</ul>
+<h3>Browser, dictation and more</h3>
+<ul>
+<li>Right-click a link and choose Open Link in Background.</li>
+<li>Dictation and Meetings: when you choose a language with Latin letters, Parakeet no longer writes Russian letters.</li>
+<li>The image preview opens long GIFs.</li>
+<li>New terminal commands: devkitty features and devkitty extensions.</li>
+<li>For new users, the left sidebar starts with icons only.</li>
+</ul>
+<h3>Known problem</h3>
+<ul>
+<li>In a narrow window with a crowded row, another widget can move when you pull one out.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build626/DevKitty-1.0.0-626.zip" length="32750069" type="application/octet-stream" sparkle:edSignature="uhi4wffK9wu/+qo2IzItg3Qo08L2mhohv5tPYxWJ0EwhJNT55S00PeWoc2Zfa5zkqrEa1826CHKoa1rg1MyNDA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build636/DevKitty-1.0.0-636.zip" length="33462462" type="application/octet-stream" sparkle:edSignature="VINkbmDezQJUPCuKVIyH5P61/BNGrRsVFTSdgB7krYS/hBj8gSdnhEvS2X64uIsskKv7JxYxk8Ys/n3E2luOBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sr8ifWI+RkyfZ+VFDpv10+3366u+DNspCy7budsLzz2aymcaOZ5R6m1s9Ur4zP4HoZMby4unZIqFnbCakFI2Aw==
-length: 1461
+edSignature: /+GXfX5t1RIVD6dhOVfjgZWJpSkjU4j8dSeDhQvbPJ58ltZMDCM/NqxgE1XrMsPaaeQnGZ+6ZvauMaxfrsB2Bw==
+length: 3044
 -->

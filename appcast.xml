@@ -5,36 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sat, 26 Dec 2026 11:38:46 +0200</pubDate>
-            <sparkle:version>645</sparkle:version>
+            <pubDate>Sat, 26 Dec 2026 14:28:07 +0200</pubDate>
+            <sparkle:version>646</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Glass widgets are calmer: a stack stays in its place, and every widget keeps its text.</p>
-<h3>Stacks of widgets</h3>
+            <description><![CDATA[<p>Closing a workspace does not blink any more.</p>
 <ul>
-<li>When you pull a widget out of a stack, the other widgets keep their text, and a stack in a corner stays in that corner.</li>
-<li>Pulling a widget off shows the same water thread as joining it.</li>
-<li>A widget joins at the end where you drop it, also when you drop it a little above or below the stack.</li>
-<li>A widget that had room only for its icon gets its text back when there is room. A widget that you collapsed yourself stays collapsed.</li>
-<li>In the Glass theme the icon of every widget is always at the right end.</li>
-<li>A widget can no longer stand on the left sidebar. When the sidebar opens, it pushes only the widgets that it would cover.</li>
-</ul>
-<h3>Menu and commands</h3>
-<ul>
-<li>Right-click a widget in a stack: the new Stack section has Collapse All, Expand All and one Opacity for the whole stack.</li>
-<li>Weather and the Mini Player have their own opacity in Settings.</li>
-<li>Command-P: Collapse all widgets, Expand all widgets and Stacked widgets opacity. After Hide all widgets, it suggests Show all widgets first.</li>
-</ul>
-<h3>Known problems</h3>
-<ul>
-<li>When a widget gets its text back, the widgets beside it can slide far to make room.</li>
-<li>When you cancel a drag, a widget can move a little past its place before it stops.</li>
+<li>When you close the last tab of a workspace, the left panel changes to the next workspace at once.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build645/DevKitty-1.0.0-645.zip" length="33587949" type="application/octet-stream" sparkle:edSignature="Pum+TEyuIJKrRdChaxCneNf071u5jWMtL/hYMyPbfYcrTq+SvYBcgmCbCVMXJtQRDqSWOVncmXckjfvvwA62AQ=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build646/DevKitty-1.0.0-646.zip" length="33590561" type="application/octet-stream" sparkle:edSignature="P3I1hkEKg9YiHCaobiPOUkKl0Hpya2vo2BOZw/u5OoOnFQaOMjTmm3lgriLqmHCDGwgqCUW/dtZPpTfg0Rj7Cg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VGc3rcfSfddNfWdYPPiXAa/4T3A/Kq2Tz4MXU1Wva5z72RXk8pD70zU2X+D0ePRhLEPxuxk80xprUJATGKlHBw==
-length: 2529
+edSignature: yb+02OMEmth7QwGlimIjTq2QXepOjTj32vS4ZZapJeeC/lwnGL4nEdHyk5Q0hW9/g/jr/Amym5RspsDOZaVjBw==
+length: 1288
 -->

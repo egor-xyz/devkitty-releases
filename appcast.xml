@@ -5,48 +5,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Fri, 25 Dec 2026 10:25:01 +0200</pubDate>
-            <sparkle:version>636</sparkle:version>
+            <pubDate>Sat, 26 Dec 2026 11:38:46 +0200</pubDate>
+            <sparkle:version>645</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>New Weather widget, a glass music player, and widgets that join each other like water.</p>
-<h3>Weather</h3>
+            <description><![CDATA[<p>Glass widgets are calmer: a stack stays in its place, and every widget keeps its text.</p>
+<h3>Stacks of widgets</h3>
 <ul>
-<li>Weather is a new extension. It is off by default: turn it on in Settings &gt; Extensions or with Command-P.</li>
-<li>It has two looks: Glass, a small widget with the temperature, and Icon, only a moving 3D icon.</li>
-<li>Point at it or click it to see the next hours and days. Use your current location or choose a city.</li>
-<li>Data from MET Norway, licence CC BY 4.0. Your place is rounded to about 1 km. There are no weather alerts.</li>
+<li>When you pull a widget out of a stack, the other widgets keep their text, and a stack in a corner stays in that corner.</li>
+<li>Pulling a widget off shows the same water thread as joining it.</li>
+<li>A widget joins at the end where you drop it, also when you drop it a little above or below the stack.</li>
+<li>A widget that had room only for its icon gets its text back when there is room. A widget that you collapsed yourself stays collapsed.</li>
+<li>In the Glass theme the icon of every widget is always at the right end.</li>
+<li>A widget can no longer stand on the left sidebar. When the sidebar opens, it pushes only the widgets that it would cover.</li>
 </ul>
-<h3>Music</h3>
+<h3>Menu and commands</h3>
 <ul>
-<li>Mini Player has a new theme, Glass: a small widget with the song and the artist. It follows Apple Music, Spotify, YouTube Music and other apps.</li>
-<li>Rest the pointer on it to open the music card with previous, pause and next.</li>
+<li>Right-click a widget in a stack: the new Stack section has Collapse All, Expand All and one Opacity for the whole stack.</li>
+<li>Weather and the Mini Player have their own opacity in Settings.</li>
+<li>Command-P: Collapse all widgets, Expand all widgets and Stacked widgets opacity. After Hide all widgets, it suggests Show all widgets first.</li>
 </ul>
-<h3>Widgets</h3>
+<h3>Known problems</h3>
 <ul>
-<li>The Glass widgets AI, System Health, Weather and Mini Player join each other in any order. Drop one between two others, and it joins both.</li>
-<li>Pull a widget out of a row, and the row closes like water. The other widgets stay where you put them.</li>
-<li>A row keeps its outer end in place when a widget opens or closes.</li>
-<li>Command-P: Hide All Widgets and Show All Widgets.</li>
-<li>The AI widget shows the context as a percentage only, and its numbers in a new Claude Code tab are no longer late.</li>
-</ul>
-<h3>Browser, dictation and more</h3>
-<ul>
-<li>Right-click a link and choose Open Link in Background.</li>
-<li>Dictation and Meetings: when you choose a language with Latin letters, Parakeet no longer writes Russian letters.</li>
-<li>The image preview opens long GIFs.</li>
-<li>New terminal commands: devkitty features and devkitty extensions.</li>
-<li>For new users, the left sidebar starts with icons only.</li>
-</ul>
-<h3>Known problem</h3>
-<ul>
-<li>In a narrow window with a crowded row, another widget can move when you pull one out.</li>
+<li>When a widget gets its text back, the widgets beside it can slide far to make room.</li>
+<li>When you cancel a drag, a widget can move a little past its place before it stops.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build636/DevKitty-1.0.0-636.zip" length="33462462" type="application/octet-stream" sparkle:edSignature="VINkbmDezQJUPCuKVIyH5P61/BNGrRsVFTSdgB7krYS/hBj8gSdnhEvS2X64uIsskKv7JxYxk8Ys/n3E2luOBw=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build645/DevKitty-1.0.0-645.zip" length="33587949" type="application/octet-stream" sparkle:edSignature="Pum+TEyuIJKrRdChaxCneNf071u5jWMtL/hYMyPbfYcrTq+SvYBcgmCbCVMXJtQRDqSWOVncmXckjfvvwA62AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /+GXfX5t1RIVD6dhOVfjgZWJpSkjU4j8dSeDhQvbPJ58ltZMDCM/NqxgE1XrMsPaaeQnGZ+6ZvauMaxfrsB2Bw==
-length: 3044
+edSignature: VGc3rcfSfddNfWdYPPiXAa/4T3A/Kq2Tz4MXU1Wva5z72RXk8pD70zU2X+D0ePRhLEPxuxk80xprUJATGKlHBw==
+length: 2529
 -->

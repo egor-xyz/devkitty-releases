@@ -5,19 +5,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sat, 26 Dec 2026 14:28:07 +0200</pubDate>
-            <sparkle:version>646</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 13:21:52 +0200</pubDate>
+            <sparkle:version>658</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Closing a workspace does not blink any more.</p>
+            <description><![CDATA[<p>Smarter Glass widgets, a pull requests widget and the weekly limit of your AI model.</p>
 <ul>
-<li>When you close the last tab of a workspace, the left panel changes to the next workspace at once.</li>
+<li>New Pull Requests widget: it shows the number of the pull request of the open session. Hold the pointer on it to see the details. It is off until you turn it on.</li>
+<li>Glass widgets make room: hold a widget over the middle of a stack, and the others move apart and leave the space for it.</li>
+<li>New switch "Keep space for widgets at the bottom" (off by default): terminals leave their last lines free, so widgets do not lie over the text. Turn it on with Cmd+P.</li>
+<li>AI widget: the weekly limit of a model comes after the 5-hour usage, for example "Fable: 95% (2d)". For Claude sessions. Devkitty asks the installed Claude for it about every 5 minutes while the widget is visible.</li>
+<li>AI widget: the card shows more, such as the account, the email and the time of each reset.</li>
+<li>Mini Player: a long song name uses the free space in its row, and keeps its width while you drag another widget.</li>
+<li>Meetings: the Mac does not go to sleep while a recording runs. It still sleeps when you close the lid.</li>
+<li>Terminal: you can paste a HEIC photo.</li>
+<li>A link from another app opens in the Devkitty window that you used last.</li>
+<li>Cmd+P finds words without a space between them and forgives one wrong letter. A typed address opens the page.</li>
+<li>All widget menus have the same words in the same order.</li>
+<li>Floating video: the button at the top right brings you back to the tab of the video.</li>
+<li>New users see the left sidebar open.</li>
 </ul>
+<p>Good to know: If you change the items of the AI widget and then go back to an older build, that widget can be empty there.</p>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build646/DevKitty-1.0.0-646.zip" length="33590561" type="application/octet-stream" sparkle:edSignature="P3I1hkEKg9YiHCaobiPOUkKl0Hpya2vo2BOZw/u5OoOnFQaOMjTmm3lgriLqmHCDGwgqCUW/dtZPpTfg0Rj7Cg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build658/DevKitty-1.0.0-658.zip" length="33767045" type="application/octet-stream" sparkle:edSignature="yxIGrqYmwEqdFKNXoslj/e2B3vUSFXBHO8+j/T5Mvc/aoK9CvNBq1AwncR+UhsRgbvaL07D+NOvbCtfzFt1ZBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yb+02OMEmth7QwGlimIjTq2QXepOjTj32vS4ZZapJeeC/lwnGL4nEdHyk5Q0hW9/g/jr/Amym5RspsDOZaVjBw==
-length: 1288
+edSignature: pAOZKcOdBGq8broI4hsBHeMgiWp0z6AS3jPWyTdng7OTcameXs7jEiDqH3/iHTl24CrsP5jmEAeJxu0eHSmtAQ==
+length: 2838
 -->

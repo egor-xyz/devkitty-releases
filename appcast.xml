@@ -5,27 +5,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Tue, 29 Dec 2026 20:05:12 +0200</pubDate>
-            <sparkle:version>676</sparkle:version>
+            <pubDate>Wed, 30 Dec 2026 00:16:27 +0200</pubDate>
+            <sparkle:version>683</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>A GitHub Actions widget, a pause for Image Cropper and calmer widgets.</p>
+            <description><![CDATA[<p>Equal split panes without blinking, and arrows in the GitHub Actions widget.</p>
 <ul>
-<li>New Glass widget for GitHub Actions: it shows your pinned workflows. While one runs, the widget names the jobs that run now, counts the time and shows the repository. When two run, they take turns. Rest the pointer on it to open the popover.</li>
-<li>The Detached theme of the GitHub Actions widget keeps the floating window.</li>
-<li>Image Cropper has its own toolbar icon: pause it for any number of minutes with a slider, or turn it off.</li>
-<li>Mini Player (Glass): rest the pointer on the widget to open the Box player with its stack of covers.</li>
-<li>A cleaner toolbar: an icon goes while its Glass widget is shown. The Quick AI icon and the Extensions menu (the puzzle icon) are gone. Turn extensions on and off in Settings or with Cmd-P.</li>
-<li>New widgets start in the Glass theme at the bottom right, and flow out of the widget beside them.</li>
-<li>Pull Requests widget: it shows at once, and its numbers roll when they change.</li>
-<li>Each AI tab of a workspace gets its own automatic icon.</li>
-<li>Split view: a browser beside a terminal ends above the widgets that are pinned at the bottom.</li>
+<li>Split panes: a new split gives all panes of its row or column the same size. The other columns stay as they are. When you close or move a pane, the others share the space equally.</li>
+<li>Split panes: nothing blinks any more. The panes and the line between them move smoothly together, and old text stays with its own terminal.</li>
+<li>Double-click the line between two panes to put it back at its equal place.</li>
+<li>GitHub Actions widget: when several workflows run, small up and down arrows go to the next or previous one. The widget no longer changes by itself.</li>
+<li>GitHub Actions widget: right-click it and open "Show in Widget" to show or hide the repository, the running job, the time and its seconds. The same switches are in Settings and in Cmd-P.</li>
+<li>GitHub Actions widget: a clear order (repository, workflow, job, time), an own color for the running job, a clock icon for a job that waits, and no cut text while there is space.</li>
+<li>GitHub Actions card: it gets wider when you open a run, so the jobs at the right are not cut.</li>
+<li>Toolbar: the Music, Pull Requests and GitHub Actions icons no longer come back in a browser tab while their Glass widget is on.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build676/DevKitty-1.0.0-676.zip" length="33972269" type="application/octet-stream" sparkle:edSignature="fYnmzXV4nwPYLNVTjWHI9xy6YdOHF7cm2/h2PZ8cC61jhDlIm9i9s8/MLzRrY4qreEVMZckpNoyN7Ex9k5ZTBA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build683/DevKitty-1.0.0-683.zip" length="34001021" type="application/octet-stream" sparkle:edSignature="EADHBSvy2pbY1qYJXQHeOEcgLDLek0nUmVBn5RzLvUVltlz2ig2k3ll9w0wJuA3gDrFb7gyH9F+jEfF2lEKPCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: B0wgBWqb7qTV8VcHLmxgXHoIU8bTjgPthBfDqvQNw7Jh3pYVQh+D7jyqgGmBZGP6teHR2my8hZh2fAyuEkxMCA==
-length: 2328
+edSignature: yVyAzN1zUkDtFflqWTFzkCcVtaqAnBT5RwwKowBOsoVeYgHJjD6VqgdP0yWfDBAGhJMFjzxOcTSUtEL3SK6FDg==
+length: 2416
 -->

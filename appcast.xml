@@ -5,27 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 28 Dec 2026 22:30:24 +0200</pubDate>
-            <sparkle:version>664</sparkle:version>
+            <pubDate>Tue, 29 Dec 2026 20:05:12 +0200</pubDate>
+            <sparkle:version>676</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Pin widgets to the bottom of the window, smoother widget drags and a full-screen fix.</p>
+            <description><![CDATA[<p>A GitHub Actions widget, a pause for Image Cropper and calmer widgets.</p>
 <ul>
-<li>Pin widgets to the bottom: drag a Glass widget near the bottom of the window and a safe area shows. Let go and the widget snaps in, and the terminal moves up above it. Drag it away and the terminal gets its space back.</li>
-<li>This needs no setting any more, so the switch "Keep space for widgets at the bottom" is gone. A widget that is at the bottom already is pinned.</li>
-<li>Full screen: when Devkitty opens again in full screen, for example after an update, the window fills the whole screen.</li>
-<li>Widget drags need less work, and no widget changes its width while you drag. The gap in a row opens under the mouse.</li>
-<li>Pull Requests: when a session has more than one pull request, the popover shows them as playing cards. Click a card at the back to bring it to the front.</li>
-<li>AI widget: its text comes before a long song name. In a narrow row the weekly model limit stays longer than the branch name.</li>
-<li>Mini Player: a long song name uses more of the free space in its row.</li>
-<li>You can paste a copied macOS screenshot again, also from an HDR screen.</li>
-<li>Meetings: the list shows the date and the start time of each meeting.</li>
+<li>New Glass widget for GitHub Actions: it shows your pinned workflows. While one runs, the widget names the jobs that run now, counts the time and shows the repository. When two run, they take turns. Rest the pointer on it to open the popover.</li>
+<li>The Detached theme of the GitHub Actions widget keeps the floating window.</li>
+<li>Image Cropper has its own toolbar icon: pause it for any number of minutes with a slider, or turn it off.</li>
+<li>Mini Player (Glass): rest the pointer on the widget to open the Box player with its stack of covers.</li>
+<li>A cleaner toolbar: an icon goes while its Glass widget is shown. The Quick AI icon and the Extensions menu (the puzzle icon) are gone. Turn extensions on and off in Settings or with Cmd-P.</li>
+<li>New widgets start in the Glass theme at the bottom right, and flow out of the widget beside them.</li>
+<li>Pull Requests widget: it shows at once, and its numbers roll when they change.</li>
+<li>Each AI tab of a workspace gets its own automatic icon.</li>
+<li>Split view: a browser beside a terminal ends above the widgets that are pinned at the bottom.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build664/DevKitty-1.0.0-664.zip" length="33833573" type="application/octet-stream" sparkle:edSignature="lSgND5mBxOiO3xsTszRqwT/P+QSe5jKaFybIlaTOuFXZTusoMFjvgHhWXrGA3aB8l4JdVFIitmYY9HWrUzwOCA=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build676/DevKitty-1.0.0-676.zip" length="33972269" type="application/octet-stream" sparkle:edSignature="fYnmzXV4nwPYLNVTjWHI9xy6YdOHF7cm2/h2PZ8cC61jhDlIm9i9s8/MLzRrY4qreEVMZckpNoyN7Ex9k5ZTBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iB1rO1ftkB1bYdPkTOENq/vLjOBUpjfLoUf4Mv75BinAxpXxUlyhezKXCu691RRSpqfOl/Z2btq7vM1G+y3nDQ==
-length: 2393
+edSignature: B0wgBWqb7qTV8VcHLmxgXHoIU8bTjgPthBfDqvQNw7Jh3pYVQh+D7jyqgGmBZGP6teHR2my8hZh2fAyuEkxMCA==
+length: 2328
 -->

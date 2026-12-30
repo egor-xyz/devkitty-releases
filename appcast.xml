@@ -5,26 +5,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 30 Dec 2026 00:16:27 +0200</pubDate>
-            <sparkle:version>683</sparkle:version>
+            <pubDate>Wed, 30 Dec 2026 11:15:50 +0200</pubDate>
+            <sparkle:version>688</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Equal split panes without blinking, and arrows in the GitHub Actions widget.</p>
+            <description><![CDATA[<p>Devkitty says when your microphone gives no sound, and pins Glass widgets more calmly.</p>
 <ul>
-<li>Split panes: a new split gives all panes of its row or column the same size. The other columns stay as they are. When you close or move a pane, the others share the space equally.</li>
-<li>Split panes: nothing blinks any more. The panes and the line between them move smoothly together, and old text stays with its own terminal.</li>
-<li>Double-click the line between two panes to put it back at its equal place.</li>
-<li>GitHub Actions widget: when several workflows run, small up and down arrows go to the next or previous one. The widget no longer changes by itself.</li>
-<li>GitHub Actions widget: right-click it and open "Show in Widget" to show or hide the repository, the running job, the time and its seconds. The same switches are in Settings and in Cmd-P.</li>
-<li>GitHub Actions widget: a clear order (repository, workflow, job, time), an own color for the running job, a clock icon for a job that waits, and no cut text while there is space.</li>
-<li>GitHub Actions card: it gets wider when you open a run, so the jobs at the right are not cut.</li>
-<li>Toolbar: the Music, Pull Requests and GitHub Actions icons no longer come back in a browser tab while their Glass widget is on.</li>
+<li>Dictation: when no sound comes from the microphone, the pill says so while it listens. With a closed laptop it says that its microphone is off. Click it for the Sound settings.</li>
+<li>Meetings: a Mic recording without sound shows a warning after 5 seconds, also on the small pill.</li>
+<li>When nothing was recorded, no speech model and no AI notes start. The meeting says "No sound recorded".</li>
+<li>Meetings: the small recording pill stays where you put it, also beside the Dock, and comes back there at the next recording.</li>
+<li>Glass widgets: near the bottom of the window the safe area comes in softly as a target. A widget is pinned only when it lies in the area. Let go above it, the widget stays there and the terminal keeps its full height.</li>
+<li>New switch in Settings, Appearance: "Pin widgets to the bottom". Turn it off to have no pinned area. It is in Cmd-P too.</li>
+<li>Toolbar: right-click the search button at the top right to hide it. Cmd-P still works. Show it again in Settings, Appearance.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build683/DevKitty-1.0.0-683.zip" length="34001021" type="application/octet-stream" sparkle:edSignature="EADHBSvy2pbY1qYJXQHeOEcgLDLek0nUmVBn5RzLvUVltlz2ig2k3ll9w0wJuA3gDrFb7gyH9F+jEfF2lEKPCg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build688/DevKitty-1.0.0-688.zip" length="34024624" type="application/octet-stream" sparkle:edSignature="0fLDPsJ7R4KEh8s9anfsCKqfPIjJmMTGcdXvyJOTX/Pb9sWKl0+WIMUufHbad5zI/2s22rIEx/ZcUAIFcOB1Dw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yVyAzN1zUkDtFflqWTFzkCcVtaqAnBT5RwwKowBOsoVeYgHJjD6VqgdP0yWfDBAGhJMFjzxOcTSUtEL3SK6FDg==
-length: 2416
+edSignature: 4R1ExW81lckeGZVOteXF9ilLmexfTL472w2WTUKeInMumujv+kCajOo2hvm8q1/9e1Y/dtKMRApZd2UPydmHBg==
+length: 2254
 -->

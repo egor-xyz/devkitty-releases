@@ -5,31 +5,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Devkitty</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 30 Dec 2026 23:44:47 +0200</pubDate>
-            <sparkle:version>699</sparkle:version>
+            <pubDate>Fri, 01 Jan 2027 08:55:21 +0200</pubDate>
+            <sparkle:version>705</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Devkitty is a simple terminal again: a much better History, and no Board.</p>
+            <description><![CDATA[<p>Pictures paste faster, shared screens in Google Meet are sharper, and a forgotten recording stops by itself.</p>
 <ul>
-<li>History (it was "Closed sessions") finds every Claude and Codex terminal chat that is still on this Mac, also chats from other terminal apps. Click one to open it again.</li>
-<li>History is grouped by day and shows the time, folder, workspace, worktree and branch. Search finds all of that and your first question. Filter with All, Claude, Codex or Browser.</li>
-<li>A chat whose folder was deleted opens in the main checkout or in a folder that you choose.</li>
-<li>Clear History asks first. Show Cleared Chats brings the Claude and Codex chats back.</li>
-<li>The Board, Board AI and the GitHub Projects sync are gone. AI names and AI icons stay. Tabs that were in the Board AI workspace stay in a normal workspace with that name. Your saved Board files stay on this Mac.</li>
-<li>AI widget: works with Codex 0.180 again and shows model, effort, context, cost, weekly limit and Git branch. It no longer jumps when you switch tabs.</li>
-<li>AI names: Codex tabs get an automatic name too, and a name gets better once, after the first answer.</li>
-<li>New Codex chats no longer end each answer with a status block.</li>
-<li>Terminal: hold Command and drag a file name to drop the real file on Finder, other apps or a terminal. Command-click opens files that have spaces in the name.</li>
-<li>Pictures in Claude Code come back by themselves after you restart Devkitty.</li>
-<li>Closing a tab where the AI only waits for you no longer asks first. A working AI or a running command still asks.</li>
-<li>GitHub Actions Glass widget: a finished run shows how long ago it finished.</li>
-<li>Meetings: a new switch, "Keep Mac awake while recording", in Settings, Recording.</li>
+<li>Screenshots: a screenshot that you drag or paste into a terminal arrives faster, above all from an HDR screen. Devkitty prepares it while you drag, or right after you copy it. The files are smaller.</li>
+<li>While Image Cropper is paused, a HEIC screenshot that you drop into a terminal is converted, so Claude Code can read it.</li>
+<li>Google Meet in the Devkitty browser: a screen that you share is sent with more detail, and smoother when Meet allows it. It uses more internet and a little more processor. The switch "Sharper screen sharing" is in Settings, Browser.</li>
+<li>Meetings: a recording that you forgot asks "Still recording?" after 5 minutes with almost no sound, and when a call ends. Without an answer it stops after 2 minutes and is saved.</li>
+<li>Meetings: after a sleep longer than 5 minutes, a recording stays paused and asks before it goes on.</li>
+<li>Meetings: Cancel stops a running transcription, a speaker search and AI notes. The recording is kept.</li>
+<li>Meetings: long recordings are transcribed in parts of about 10 minutes, with less work at the same time. A transcription that did not finish two times waits for your click.</li>
+<li>Meetings: Transcribe Again keeps the old text and the speaker names until the new text is ready.</li>
+<li>Meetings: a Google Meet recording that started from the call prompt no longer stops after one minute.</li>
+<li>Search: when you hide the search button in the toolbar, Cmd+P still opens the search.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build699/DevKitty-1.0.0-699.zip" length="31149056" type="application/octet-stream" sparkle:edSignature="5x4OHqECR4+7mYW9+g2DB/k+m/qnOLIIyIMCirLi0FJmoEd8tpwlUhv3isTV3hx6do4EOfcBY1kUZOkjJlVIBg=="></enclosure>
+            <enclosure url="https://github.com/egor-xyz/devkitty-releases/releases/download/v1.0.0-build705/DevKitty-1.0.0-705.zip" length="31247674" type="application/octet-stream" sparkle:edSignature="pY/ImvGtegMHrW1pNVgb/R/pmDNHD3pFLNxoRnYoutd5O/U8ICMDOCRrGrMqd0rcbLaBpT2w2GyF8fifx2+VBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rwO8clIW6Kpe68fLypn5gtocdO4trXKA8K3MyNsiPLo46/+DM35QgPw3g3KQ6xfPHqXx3BD5WnGV1NVeZZPBCA==
-length: 2885
+edSignature: +hgY8d7nSLcws7T2HgHKmkvX+6C5Z3wqAqJWPURNiAfZ++tMOmTRaw35x8fvkLeZe4LYcpn+wXaTbsSUFG9vDQ==
+length: 2727
 -->
